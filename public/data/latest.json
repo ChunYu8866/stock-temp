@@ -1,7 +1,7 @@
 {
   "date": "2026-12-10",
   "requestedDate": "2026-12-11",
-  "updatedAt": "2026-12-11T03:46:52.407Z",
+  "updatedAt": "2026-12-11T04:01:41.240Z",
   "marketChg1d": 0.64,
   "isMarketDown": false,
   "sectors": [
@@ -15,12 +15,12 @@
         "6643"
       ],
       "net_1d_yi": -3.77,
-      "net_5d_yi": 81.27,
-      "net_20d_yi": 287.01,
-      "avg_abs_daily_20d": 22.79,
-      "chg_1d": 1.41,
-      "chg_5d": -0.22,
-      "accel": 1.9,
+      "net_5d_yi": 124.07,
+      "net_20d_yi": 260.63,
+      "avg_abs_daily_20d": 23.61,
+      "chg_1d": 1.18,
+      "chg_5d": -3.88,
+      "accel": 11.78,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -41,12 +41,12 @@
         "8050"
       ],
       "net_1d_yi": -15.14,
-      "net_5d_yi": 25.32,
-      "net_20d_yi": 17.48,
-      "avg_abs_daily_20d": 24.33,
-      "chg_1d": -0.43,
-      "chg_5d": -2.44,
-      "accel": 4.19,
+      "net_5d_yi": 25.82,
+      "net_20d_yi": 47.26,
+      "avg_abs_daily_20d": 22.89,
+      "chg_1d": -0.35,
+      "chg_5d": -2.78,
+      "accel": 2.8,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -65,12 +65,12 @@
         "6510"
       ],
       "net_1d_yi": 3.75,
-      "net_5d_yi": 14.05,
-      "net_20d_yi": 48.62,
-      "avg_abs_daily_20d": 3.86,
-      "chg_1d": 2.35,
-      "chg_5d": -3.71,
-      "accel": 0.38,
+      "net_5d_yi": 13.63,
+      "net_20d_yi": 34.7,
+      "avg_abs_daily_20d": 3.3,
+      "chg_1d": 1.58,
+      "chg_5d": -1.64,
+      "accel": 0.99,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -88,12 +88,12 @@
         "8027"
       ],
       "net_1d_yi": 0.63,
-      "net_5d_yi": 13.14,
-      "net_20d_yi": 69.82,
-      "avg_abs_daily_20d": 4.99,
-      "chg_1d": 3.19,
-      "chg_5d": -3.18,
-      "accel": -0.86,
+      "net_5d_yi": 10.67,
+      "net_20d_yi": 70.3,
+      "avg_abs_daily_20d": 5.08,
+      "chg_1d": 2.49,
+      "chg_5d": -2.04,
+      "accel": -1.38,
       "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -120,12 +120,12 @@
         "8162"
       ],
       "net_1d_yi": -0.1,
-      "net_5d_yi": 10.92,
-      "net_20d_yi": -18.24,
-      "avg_abs_daily_20d": 3.88,
-      "chg_1d": 1.5,
-      "chg_5d": -3.93,
-      "accel": 3.1,
+      "net_5d_yi": 8.74,
+      "net_20d_yi": -18.12,
+      "avg_abs_daily_20d": 3.61,
+      "chg_1d": 1.2,
+      "chg_5d": -7.22,
+      "accel": 2.65,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -141,11 +141,11 @@
         "6230"
       ],
       "net_1d_yi": 0.61,
-      "net_5d_yi": 9.77,
-      "net_20d_yi": 156.74,
-      "avg_abs_daily_20d": 13.06,
+      "net_5d_yi": 8.58,
+      "net_20d_yi": 151.94,
+      "avg_abs_daily_20d": 13.04,
       "chg_1d": 2.36,
-      "chg_5d": -4.37,
+      "chg_5d": -4.95,
       "accel": -5.88,
       "category": "yellow",
       "is_bottom_fishing": false,
@@ -174,12 +174,12 @@
         "9106"
       ],
       "net_1d_yi": -4.53,
-      "net_5d_yi": 6.61,
-      "net_20d_yi": 39.79,
-      "avg_abs_daily_20d": 9.62,
-      "chg_1d": 2,
-      "chg_5d": -4.36,
-      "accel": -0.67,
+      "net_5d_yi": 6.6,
+      "net_20d_yi": 57.67,
+      "avg_abs_daily_20d": 8.74,
+      "chg_1d": 1.84,
+      "chg_5d": -5.5,
+      "accel": -1.56,
       "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -198,11 +198,11 @@
       ],
       "net_1d_yi": 3.58,
       "net_5d_yi": 5.5,
-      "net_20d_yi": 19.87,
-      "avg_abs_daily_20d": 1.11,
+      "net_20d_yi": 17.23,
+      "avg_abs_daily_20d": 0.98,
       "chg_1d": 1.98,
       "chg_5d": -0.65,
-      "accel": 0.11,
+      "accel": 0.24,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -229,34 +229,12 @@
         "8070"
       ],
       "net_1d_yi": 3.89,
-      "net_5d_yi": 5.39,
-      "net_20d_yi": -25.98,
-      "avg_abs_daily_20d": 2.64,
-      "chg_1d": 2.44,
-      "chg_5d": -1.05,
-      "accel": 2.38,
-      "category": "green",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "功率電感",
-      "stocks": [
-        "2350",
-        "2452",
-        "3068",
-        "3533",
-        "3593",
-        "6175",
-        "6285"
-      ],
-      "net_1d_yi": 7.31,
-      "net_5d_yi": 4.14,
-      "net_20d_yi": 8.47,
-      "avg_abs_daily_20d": 3.86,
-      "chg_1d": 2.83,
-      "chg_5d": -0.97,
-      "accel": 0.4,
+      "net_5d_yi": 5.46,
+      "net_20d_yi": -24.24,
+      "avg_abs_daily_20d": 2.56,
+      "chg_1d": 3.61,
+      "chg_5d": 0.61,
+      "accel": 2.3,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -286,12 +264,56 @@
         "8111"
       ],
       "net_1d_yi": 1.37,
-      "net_5d_yi": 3.8,
-      "net_20d_yi": 19.14,
-      "avg_abs_daily_20d": 2.8,
-      "chg_1d": 1.48,
-      "chg_5d": -2.26,
-      "accel": -0.2,
+      "net_5d_yi": 4.27,
+      "net_20d_yi": 13.82,
+      "avg_abs_daily_20d": 2.59,
+      "chg_1d": 1.74,
+      "chg_5d": -2.67,
+      "accel": 0.16,
+      "category": "green",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "功率電感",
+      "stocks": [
+        "2350",
+        "2452",
+        "3068",
+        "3533",
+        "3593",
+        "6175",
+        "6285"
+      ],
+      "net_1d_yi": 7.31,
+      "net_5d_yi": 4.14,
+      "net_20d_yi": 13.27,
+      "avg_abs_daily_20d": 3.62,
+      "chg_1d": 3.16,
+      "chg_5d": 0.91,
+      "accel": 0.16,
+      "category": "green",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "國防軍工",
+      "stocks": [
+        "1597",
+        "2206",
+        "2634",
+        "2645",
+        "3491",
+        "6753",
+        "8033"
+      ],
+      "net_1d_yi": 0.31,
+      "net_5d_yi": 3.99,
+      "net_20d_yi": 35.75,
+      "avg_abs_daily_20d": 3.23,
+      "chg_1d": 4.76,
+      "chg_5d": 3.83,
+      "accel": -0.99,
       "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -318,39 +340,12 @@
         "4580"
       ],
       "net_1d_yi": -2.06,
-      "net_5d_yi": 3.31,
-      "net_20d_yi": -49.66,
-      "avg_abs_daily_20d": 7.4,
-      "chg_1d": 1.42,
-      "chg_5d": -0.77,
-      "accel": 3.15,
-      "category": "green",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "AI PC 筆電與平板",
-      "stocks": [
-        "2301",
-        "2324",
-        "2352",
-        "2357",
-        "2364",
-        "2365",
-        "2377",
-        "2425",
-        "2474",
-        "3611",
-        "3625",
-        "3673"
-      ],
-      "net_1d_yi": 1.98,
-      "net_5d_yi": 2.71,
-      "net_20d_yi": -23.88,
-      "avg_abs_daily_20d": 6.78,
-      "chg_1d": 3.13,
-      "chg_5d": 0.93,
-      "accel": 1.74,
+      "net_5d_yi": 3.57,
+      "net_20d_yi": -43.82,
+      "avg_abs_daily_20d": 7.14,
+      "chg_1d": 1.65,
+      "chg_5d": -0.55,
+      "accel": 2.91,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -372,12 +367,39 @@
         "7704"
       ],
       "net_1d_yi": 0.6,
-      "net_5d_yi": 2.31,
-      "net_20d_yi": 7.01,
-      "avg_abs_daily_20d": 0.56,
-      "chg_1d": 0.59,
-      "chg_5d": -0.75,
-      "accel": 0.11,
+      "net_5d_yi": 2.73,
+      "net_20d_yi": 5.55,
+      "avg_abs_daily_20d": 0.53,
+      "chg_1d": 0.86,
+      "chg_5d": 1.6,
+      "accel": 0.27,
+      "category": "green",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "AI PC 筆電與平板",
+      "stocks": [
+        "2301",
+        "2324",
+        "2352",
+        "2357",
+        "2364",
+        "2365",
+        "2377",
+        "2425",
+        "2474",
+        "3611",
+        "3625",
+        "3673"
+      ],
+      "net_1d_yi": 1.98,
+      "net_5d_yi": 2.72,
+      "net_20d_yi": -21.21,
+      "avg_abs_daily_20d": 6.64,
+      "chg_1d": 3.2,
+      "chg_5d": -0.29,
+      "accel": 1.6,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -401,12 +423,12 @@
         "8477"
       ],
       "net_1d_yi": 1.2,
-      "net_5d_yi": 1.73,
-      "net_20d_yi": -3.65,
-      "avg_abs_daily_20d": 1.29,
-      "chg_1d": 1.56,
-      "chg_5d": 2.12,
-      "accel": 0.53,
+      "net_5d_yi": 1.77,
+      "net_20d_yi": 2.05,
+      "avg_abs_daily_20d": 1.01,
+      "chg_1d": 0.64,
+      "chg_5d": 0.52,
+      "accel": 0.25,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -433,12 +455,12 @@
         "8109"
       ],
       "net_1d_yi": 0.42,
-      "net_5d_yi": 1.27,
-      "net_20d_yi": 1.89,
-      "avg_abs_daily_20d": 0.52,
-      "chg_1d": 0.92,
-      "chg_5d": -0.34,
-      "accel": 0.16,
+      "net_5d_yi": 1.33,
+      "net_20d_yi": 0.84,
+      "avg_abs_daily_20d": 0.47,
+      "chg_1d": 1.1,
+      "chg_5d": -0.54,
+      "accel": 0.22,
       "category": "green",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -456,35 +478,13 @@
         "6940"
       ],
       "net_1d_yi": 0.35,
-      "net_5d_yi": 1.11,
-      "net_20d_yi": 0.41,
-      "avg_abs_daily_20d": 0.48,
-      "chg_1d": 1.13,
-      "chg_5d": -4.16,
-      "accel": 0.2,
+      "net_5d_yi": 1.03,
+      "net_20d_yi": -0.33,
+      "avg_abs_daily_20d": 0.45,
+      "chg_1d": 2.35,
+      "chg_5d": -5.41,
+      "accel": 0.22,
       "category": "green",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "Edge AI AIoT",
-      "stocks": [
-        "3227",
-        "4925",
-        "4980",
-        "6414",
-        "6579",
-        "7455",
-        "8234"
-      ],
-      "net_1d_yi": 0.16,
-      "net_5d_yi": 0.72,
-      "net_20d_yi": 7.09,
-      "avg_abs_daily_20d": 0.59,
-      "chg_1d": 1.98,
-      "chg_5d": 4.12,
-      "accel": -0.21,
-      "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
     },
@@ -505,12 +505,34 @@
         "8199"
       ],
       "net_1d_yi": 0.91,
-      "net_5d_yi": 0.66,
-      "net_20d_yi": 18.46,
-      "avg_abs_daily_20d": 1.52,
-      "chg_1d": 1.41,
-      "chg_5d": -6.05,
-      "accel": -0.79,
+      "net_5d_yi": 0.79,
+      "net_20d_yi": 17.95,
+      "avg_abs_daily_20d": 1.49,
+      "chg_1d": 1.29,
+      "chg_5d": -6.58,
+      "accel": -0.74,
+      "category": "yellow",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "Edge AI AIoT",
+      "stocks": [
+        "3227",
+        "4925",
+        "4980",
+        "6414",
+        "6579",
+        "7455",
+        "8234"
+      ],
+      "net_1d_yi": 0.16,
+      "net_5d_yi": 0.78,
+      "net_20d_yi": 6.65,
+      "avg_abs_daily_20d": 0.54,
+      "chg_1d": 1.31,
+      "chg_5d": 1.53,
+      "accel": -0.18,
       "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -541,33 +563,11 @@
       ],
       "net_1d_yi": 0.06,
       "net_5d_yi": 0.65,
-      "net_20d_yi": 18.66,
-      "avg_abs_daily_20d": 1.36,
-      "chg_1d": 1.88,
-      "chg_5d": -0.95,
-      "accel": -0.8,
-      "category": "yellow",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "國防軍工",
-      "stocks": [
-        "1597",
-        "2206",
-        "2634",
-        "2645",
-        "3491",
-        "6753",
-        "8033"
-      ],
-      "net_1d_yi": 0.31,
-      "net_5d_yi": 0.64,
-      "net_20d_yi": 32.34,
-      "avg_abs_daily_20d": 3.41,
-      "chg_1d": 4.13,
-      "chg_5d": 2.71,
-      "accel": -1.49,
+      "net_20d_yi": 18.98,
+      "avg_abs_daily_20d": 1.38,
+      "chg_1d": 1.82,
+      "chg_5d": -0.77,
+      "accel": -0.82,
       "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -580,7 +580,7 @@
       ],
       "net_1d_yi": -0.02,
       "net_5d_yi": 0.33,
-      "net_20d_yi": -0.22,
+      "net_20d_yi": -0.3,
       "avg_abs_daily_20d": 0.14,
       "chg_1d": 0.57,
       "chg_5d": -2.89,
@@ -599,12 +599,12 @@
         "6276"
       ],
       "net_1d_yi": 0.12,
-      "net_5d_yi": 0.27,
-      "net_20d_yi": 4.73,
-      "avg_abs_daily_20d": 0.33,
-      "chg_1d": 2.69,
-      "chg_5d": -2.78,
-      "accel": -0.18,
+      "net_5d_yi": 0.32,
+      "net_20d_yi": 4.4,
+      "avg_abs_daily_20d": 0.32,
+      "chg_1d": 2.15,
+      "chg_5d": -7.17,
+      "accel": -0.16,
       "category": "yellow",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -622,7 +622,7 @@
       ],
       "net_1d_yi": 0.01,
       "net_5d_yi": 0.03,
-      "net_20d_yi": -0.36,
+      "net_20d_yi": -0.33,
       "avg_abs_daily_20d": 0.02,
       "chg_1d": 1.36,
       "chg_5d": 0.9,
@@ -639,7 +639,7 @@
       ],
       "net_1d_yi": 0,
       "net_5d_yi": 0.03,
-      "net_20d_yi": 0.03,
+      "net_20d_yi": 0.02,
       "avg_abs_daily_20d": 0.01,
       "chg_1d": -0.4,
       "chg_5d": -3.97,
@@ -657,8 +657,8 @@
       "net_5d_yi": 0,
       "net_20d_yi": -0.02,
       "avg_abs_daily_20d": 0,
-      "chg_1d": -3.9,
-      "chg_5d": 3.22,
+      "chg_1d": 0,
+      "chg_5d": 0,
       "accel": 0,
       "category": "gray",
       "is_bottom_fishing": false,
@@ -676,6 +676,54 @@
       "chg_1d": 0.65,
       "chg_5d": 1.75,
       "accel": 0,
+      "category": "gray",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "光感測與元件",
+      "stocks": [
+        "2448",
+        "2494",
+        "3080",
+        "3627",
+        "3698",
+        "5220",
+        "5251",
+        "5267",
+        "5277",
+        "6419",
+        "6434",
+        "6477",
+        "6498",
+        "6560"
+      ],
+      "net_1d_yi": -0.01,
+      "net_5d_yi": -0.01,
+      "net_20d_yi": -0.03,
+      "avg_abs_daily_20d": 0.04,
+      "chg_1d": 6.98,
+      "chg_5d": 0,
+      "accel": 0,
+      "category": "gray",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "MicroLED 顯示供應鏈",
+      "stocks": [
+        "3535",
+        "3615",
+        "6111",
+        "6854"
+      ],
+      "net_1d_yi": 0.05,
+      "net_5d_yi": -0.06,
+      "net_20d_yi": 0.58,
+      "avg_abs_daily_20d": 0.06,
+      "chg_1d": -3.14,
+      "chg_5d": -12.96,
+      "accel": -0.04,
       "category": "gray",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -702,61 +750,41 @@
         "8071"
       ],
       "net_1d_yi": 0.81,
-      "net_5d_yi": -0.01,
-      "net_20d_yi": 0,
-      "avg_abs_daily_20d": 0.56,
-      "chg_1d": 2.16,
-      "chg_5d": 0.9,
-      "accel": 0,
+      "net_5d_yi": -0.34,
+      "net_20d_yi": -1.18,
+      "avg_abs_daily_20d": 0.57,
+      "chg_1d": 2.65,
+      "chg_5d": 2.07,
+      "accel": -0.01,
       "category": "gray",
       "is_bottom_fishing": false,
       "bottom_score": 0
     },
     {
-      "name": "光感測與元件",
+      "name": "連接器 工業消費",
       "stocks": [
-        "2448",
-        "2494",
-        "3080",
-        "3627",
-        "3698",
-        "5220",
-        "5251",
-        "5267",
-        "5277",
-        "6419",
-        "6434",
-        "6477",
-        "6498",
-        "6560"
+        "5228",
+        "5254",
+        "5383",
+        "6124",
+        "6133",
+        "6192",
+        "6279",
+        "6292",
+        "6418",
+        "6422",
+        "6432",
+        "6573",
+        "6584"
       ],
-      "net_1d_yi": -0.01,
-      "net_5d_yi": -0.06,
-      "net_20d_yi": 0.08,
-      "avg_abs_daily_20d": 0.05,
-      "chg_1d": 3.42,
-      "chg_5d": -0.2,
-      "accel": -0.02,
-      "category": "gray",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "MicroLED 顯示供應鏈",
-      "stocks": [
-        "3535",
-        "3615",
-        "6111",
-        "6854"
-      ],
-      "net_1d_yi": 0.05,
-      "net_5d_yi": -0.07,
-      "net_20d_yi": 0.82,
-      "avg_abs_daily_20d": 0.08,
-      "chg_1d": -0.48,
-      "chg_5d": -7.86,
-      "accel": -0.05,
-      "category": "gray",
+      "net_1d_yi": 0.03,
+      "net_5d_yi": -0.53,
+      "net_20d_yi": -3.46,
+      "avg_abs_daily_20d": 0.26,
+      "chg_1d": 0.96,
+      "chg_5d": -3.22,
+      "accel": 0.07,
+      "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
     },
@@ -784,40 +812,12 @@
         "8155"
       ],
       "net_1d_yi": 0.16,
-      "net_5d_yi": -0.58,
-      "net_20d_yi": 0.4,
-      "avg_abs_daily_20d": 0.84,
-      "chg_1d": 1.11,
-      "chg_5d": 0.5,
-      "accel": -0.14,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "連接器 工業消費",
-      "stocks": [
-        "5228",
-        "5254",
-        "5383",
-        "6124",
-        "6133",
-        "6192",
-        "6279",
-        "6292",
-        "6418",
-        "6422",
-        "6432",
-        "6573",
-        "6584"
-      ],
-      "net_1d_yi": 0.03,
-      "net_5d_yi": -0.62,
-      "net_20d_yi": -2.69,
-      "avg_abs_daily_20d": 0.24,
-      "chg_1d": 1.42,
-      "chg_5d": -1.8,
-      "accel": 0.01,
+      "net_5d_yi": -0.68,
+      "net_20d_yi": -1.17,
+      "avg_abs_daily_20d": 0.75,
+      "chg_1d": 0.92,
+      "chg_5d": -0.66,
+      "accel": -0.08,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -846,12 +846,12 @@
         "6994"
       ],
       "net_1d_yi": 0.12,
-      "net_5d_yi": -0.9,
-      "net_20d_yi": -0.35,
-      "avg_abs_daily_20d": 0.6,
-      "chg_1d": 1.44,
-      "chg_5d": -3.71,
-      "accel": -0.16,
+      "net_5d_yi": -0.85,
+      "net_20d_yi": -0.83,
+      "avg_abs_daily_20d": 0.59,
+      "chg_1d": 2.94,
+      "chg_5d": -3.78,
+      "accel": -0.13,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -876,33 +876,12 @@
         "6512"
       ],
       "net_1d_yi": 0.09,
-      "net_5d_yi": -1.15,
-      "net_20d_yi": -1.61,
-      "avg_abs_daily_20d": 0.25,
-      "chg_1d": 1.59,
-      "chg_5d": -1.09,
-      "accel": -0.15,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "機殼與滑軌",
-      "stocks": [
-        "2491",
-        "3540",
-        "3693",
-        "6115",
-        "6117",
-        "6903"
-      ],
-      "net_1d_yi": -0.05,
-      "net_5d_yi": -1.15,
-      "net_20d_yi": -9.4,
-      "avg_abs_daily_20d": 0.73,
-      "chg_1d": 0.44,
-      "chg_5d": -0.97,
-      "accel": 0.24,
+      "net_5d_yi": -1.02,
+      "net_20d_yi": -0.37,
+      "avg_abs_daily_20d": 0.26,
+      "chg_1d": 2.31,
+      "chg_5d": -0.38,
+      "accel": -0.19,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -919,12 +898,12 @@
         "7823"
       ],
       "net_1d_yi": -0.44,
-      "net_5d_yi": -1.34,
-      "net_20d_yi": -0.82,
-      "avg_abs_daily_20d": 0.99,
-      "chg_1d": 3.33,
-      "chg_5d": -3.06,
-      "accel": -0.23,
+      "net_5d_yi": -1.35,
+      "net_20d_yi": 0.08,
+      "avg_abs_daily_20d": 0.94,
+      "chg_1d": 9.93,
+      "chg_5d": 2.53,
+      "accel": -0.27,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -935,12 +914,12 @@
         "4931"
       ],
       "net_1d_yi": 0,
-      "net_5d_yi": -1.98,
-      "net_20d_yi": -0.19,
-      "avg_abs_daily_20d": 0.23,
-      "chg_1d": 2.75,
-      "chg_5d": -4.17,
-      "accel": -0.39,
+      "net_5d_yi": -1.58,
+      "net_20d_yi": -0.65,
+      "avg_abs_daily_20d": 0.25,
+      "chg_1d": 0,
+      "chg_5d": 0,
+      "accel": -0.28,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -954,60 +933,33 @@
         "6558"
       ],
       "net_1d_yi": 0.01,
-      "net_5d_yi": -2.14,
-      "net_20d_yi": -8.88,
-      "avg_abs_daily_20d": 0.53,
-      "chg_1d": 1.92,
-      "chg_5d": -3.99,
-      "accel": 0.02,
+      "net_5d_yi": -1.69,
+      "net_20d_yi": -9.62,
+      "avg_abs_daily_20d": 0.63,
+      "chg_1d": 2.45,
+      "chg_5d": -2.61,
+      "accel": 0.14,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
     },
     {
-      "name": "散裝航運",
+      "name": "機殼與滑軌",
       "stocks": [
-        "2208",
-        "2601",
-        "2606",
-        "2617",
-        "2643",
-        "2646",
-        "5603",
-        "5608",
-        "5609",
-        "7716"
+        "2491",
+        "3540",
+        "3693",
+        "6115",
+        "6117",
+        "6903"
       ],
-      "net_1d_yi": 0.4,
-      "net_5d_yi": -2.19,
-      "net_20d_yi": -3.37,
-      "avg_abs_daily_20d": 0.41,
-      "chg_1d": 1.42,
-      "chg_5d": -0.66,
-      "accel": -0.27,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "離岸風電",
-      "stocks": [
-        "2072",
-        "3708",
-        "3712",
-        "6793",
-        "7583",
-        "7702",
-        "7786",
-        "9958"
-      ],
-      "net_1d_yi": -0.19,
-      "net_5d_yi": -2.36,
-      "net_20d_yi": 2.15,
-      "avg_abs_daily_20d": 0.43,
-      "chg_1d": 1.96,
-      "chg_5d": -0.97,
-      "accel": -0.58,
+      "net_1d_yi": -0.05,
+      "net_5d_yi": -1.85,
+      "net_20d_yi": -8.84,
+      "avg_abs_daily_20d": 0.69,
+      "chg_1d": 0.09,
+      "chg_5d": 0.67,
+      "accel": 0.07,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1034,12 +986,60 @@
         "7714"
       ],
       "net_1d_yi": 0,
-      "net_5d_yi": -2.46,
-      "net_20d_yi": -2.16,
-      "avg_abs_daily_20d": 0.56,
-      "chg_1d": 2.38,
-      "chg_5d": 2.82,
-      "accel": -0.38,
+      "net_5d_yi": -2.06,
+      "net_20d_yi": -2.01,
+      "avg_abs_daily_20d": 0.58,
+      "chg_1d": 0.93,
+      "chg_5d": -4.41,
+      "accel": -0.31,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "散裝航運",
+      "stocks": [
+        "2208",
+        "2601",
+        "2606",
+        "2617",
+        "2643",
+        "2646",
+        "5603",
+        "5608",
+        "5609",
+        "7716"
+      ],
+      "net_1d_yi": 0.4,
+      "net_5d_yi": -2.19,
+      "net_20d_yi": -2.94,
+      "avg_abs_daily_20d": 0.39,
+      "chg_1d": 2.04,
+      "chg_5d": -1.23,
+      "accel": -0.29,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "離岸風電",
+      "stocks": [
+        "2072",
+        "3708",
+        "3712",
+        "6793",
+        "7583",
+        "7702",
+        "7786",
+        "9958"
+      ],
+      "net_1d_yi": -0.19,
+      "net_5d_yi": -2.36,
+      "net_20d_yi": 0.75,
+      "avg_abs_daily_20d": 0.36,
+      "chg_1d": 1.96,
+      "chg_5d": -0.97,
+      "accel": -0.51,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1052,11 +1052,11 @@
       ],
       "net_1d_yi": 0.03,
       "net_5d_yi": -2.65,
-      "net_20d_yi": -19.63,
-      "avg_abs_daily_20d": 1.37,
+      "net_20d_yi": -19.45,
+      "avg_abs_daily_20d": 1.36,
       "chg_1d": 0.98,
       "chg_5d": -1.98,
-      "accel": 0.45,
+      "accel": 0.44,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1070,34 +1070,46 @@
         "6290"
       ],
       "net_1d_yi": 0,
-      "net_5d_yi": -3.07,
-      "net_20d_yi": 0.4,
-      "avg_abs_daily_20d": 0.68,
-      "chg_1d": 3.57,
-      "chg_5d": 1.77,
-      "accel": -0.63,
+      "net_5d_yi": -2.75,
+      "net_20d_yi": -3.94,
+      "avg_abs_daily_20d": 0.64,
+      "chg_1d": 0,
+      "chg_5d": 0,
+      "accel": -0.35,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
     },
     {
-      "name": "NOR Flash 利基記憶體",
+      "name": "面板產業",
       "stocks": [
-        "2337",
-        "3006",
-        "5351",
-        "8054",
-        "8104",
-        "8261",
-        "8299"
+        "2384",
+        "2406",
+        "2409",
+        "2475",
+        "2499",
+        "3009",
+        "3383",
+        "3481",
+        "3504",
+        "3630",
+        "4942",
+        "5245",
+        "5371",
+        "6116",
+        "6176",
+        "6225",
+        "6289",
+        "6682",
+        "8069"
       ],
-      "net_1d_yi": -1.9,
-      "net_5d_yi": -4.16,
-      "net_20d_yi": 105.08,
-      "avg_abs_daily_20d": 11.52,
-      "chg_1d": 2.14,
-      "chg_5d": -5.82,
-      "accel": -6.08,
+      "net_1d_yi": 5.17,
+      "net_5d_yi": -4.15,
+      "net_20d_yi": 26.98,
+      "avg_abs_daily_20d": 7.34,
+      "chg_1d": 1.81,
+      "chg_5d": -3.08,
+      "accel": -2.18,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1115,12 +1127,12 @@
         "6640"
       ],
       "net_1d_yi": -2.78,
-      "net_5d_yi": -5.22,
-      "net_20d_yi": 12.38,
-      "avg_abs_daily_20d": 1.99,
-      "chg_1d": 2.67,
-      "chg_5d": -1.44,
-      "accel": -1.66,
+      "net_5d_yi": -5.03,
+      "net_20d_yi": 11.29,
+      "avg_abs_daily_20d": 1.92,
+      "chg_1d": 2.35,
+      "chg_5d": 0.14,
+      "accel": -1.57,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1150,12 +1162,33 @@
         "8367"
       ],
       "net_1d_yi": -1.08,
-      "net_5d_yi": -5.22,
-      "net_20d_yi": 78.24,
-      "avg_abs_daily_20d": 5.73,
-      "chg_1d": 0.98,
-      "chg_5d": -0.75,
-      "accel": -4.96,
+      "net_5d_yi": -5.19,
+      "net_20d_yi": 79.23,
+      "avg_abs_daily_20d": 5.68,
+      "chg_1d": 1,
+      "chg_5d": -0.74,
+      "accel": -5,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "CNC 工具機",
+      "stocks": [
+        "1530",
+        "1583",
+        "2374",
+        "3167",
+        "4587",
+        "6609"
+      ],
+      "net_1d_yi": -2.81,
+      "net_5d_yi": -5.41,
+      "net_20d_yi": 1.39,
+      "avg_abs_daily_20d": 2.79,
+      "chg_1d": 3.64,
+      "chg_5d": 0.52,
+      "accel": -1.15,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1182,33 +1215,12 @@
         "8215"
       ],
       "net_1d_yi": 0.68,
-      "net_5d_yi": -5.23,
-      "net_20d_yi": -47.21,
-      "avg_abs_daily_20d": 6.22,
-      "chg_1d": 1.69,
-      "chg_5d": -3.05,
-      "accel": 1.31,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "CNC 工具機",
-      "stocks": [
-        "1530",
-        "1583",
-        "2374",
-        "3167",
-        "4587",
-        "6609"
-      ],
-      "net_1d_yi": -2.81,
-      "net_5d_yi": -5.36,
-      "net_20d_yi": 1.64,
-      "avg_abs_daily_20d": 2.78,
-      "chg_1d": 4.17,
-      "chg_5d": 0.07,
-      "accel": -1.15,
+      "net_5d_yi": -5.72,
+      "net_20d_yi": -63.55,
+      "avg_abs_daily_20d": 5.58,
+      "chg_1d": 1.87,
+      "chg_5d": -2.83,
+      "accel": 2.03,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1222,45 +1234,11 @@
       ],
       "net_1d_yi": -3.17,
       "net_5d_yi": -7.01,
-      "net_20d_yi": 69.78,
-      "avg_abs_daily_20d": 6.3,
+      "net_20d_yi": 71.31,
+      "avg_abs_daily_20d": 6.22,
       "chg_1d": 4.96,
       "chg_5d": 3.52,
-      "accel": -4.89,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "面板產業",
-      "stocks": [
-        "2384",
-        "2406",
-        "2409",
-        "2475",
-        "2499",
-        "3009",
-        "3383",
-        "3481",
-        "3504",
-        "3630",
-        "4942",
-        "5245",
-        "5371",
-        "6116",
-        "6176",
-        "6225",
-        "6289",
-        "6682",
-        "8069"
-      ],
-      "net_1d_yi": 5.17,
-      "net_5d_yi": -7.72,
-      "net_20d_yi": 19.74,
-      "avg_abs_daily_20d": 7.7,
-      "chg_1d": 2.19,
-      "chg_5d": -1.82,
-      "accel": -2.53,
+      "accel": -4.97,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1283,33 +1261,34 @@
         "7856"
       ],
       "net_1d_yi": 0.02,
-      "net_5d_yi": -13.69,
-      "net_20d_yi": -16.29,
-      "avg_abs_daily_20d": 2.29,
-      "chg_1d": 3.12,
-      "chg_5d": -4.27,
-      "accel": -1.92,
+      "net_5d_yi": -13.64,
+      "net_20d_yi": -27.09,
+      "avg_abs_daily_20d": 2.33,
+      "chg_1d": 1.01,
+      "chg_5d": 0.08,
+      "accel": -1.37,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
     },
     {
-      "name": "矽晶圓",
+      "name": "NOR Flash 利基記憶體",
       "stocks": [
-        "3016",
-        "3105",
-        "3532",
-        "5483",
-        "6182",
-        "6488"
+        "2337",
+        "3006",
+        "5351",
+        "8054",
+        "8104",
+        "8261",
+        "8299"
       ],
-      "net_1d_yi": 0.58,
-      "net_5d_yi": -19.5,
-      "net_20d_yi": 6.45,
-      "avg_abs_daily_20d": 9.84,
-      "chg_1d": 3.19,
-      "chg_5d": -5.49,
-      "accel": -4.22,
+      "net_1d_yi": -1.9,
+      "net_5d_yi": -18.92,
+      "net_20d_yi": 57.55,
+      "avg_abs_daily_20d": 11.02,
+      "chg_1d": 2.2,
+      "chg_5d": -5.99,
+      "accel": -6.66,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1321,11 +1300,37 @@
       ],
       "net_1d_yi": 7.23,
       "net_5d_yi": -19.79,
-      "net_20d_yi": -128.29,
-      "avg_abs_daily_20d": 12.21,
+      "net_20d_yi": -109.48,
+      "avg_abs_daily_20d": 11.27,
       "chg_1d": 9.86,
       "chg_5d": -2.42,
-      "accel": 2.46,
+      "accel": 1.52,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "高速光模組",
+      "stocks": [
+        "3081",
+        "3234",
+        "3303",
+        "3450",
+        "4906",
+        "4979",
+        "6177",
+        "6207",
+        "6588",
+        "7717",
+        "8121"
+      ],
+      "net_1d_yi": 0.6,
+      "net_5d_yi": -24.11,
+      "net_20d_yi": -11.99,
+      "avg_abs_daily_20d": 5.04,
+      "chg_1d": 2.67,
+      "chg_5d": -0.41,
+      "accel": -4.22,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1348,38 +1353,12 @@
         "8038"
       ],
       "net_1d_yi": 15.54,
-      "net_5d_yi": -25.65,
-      "net_20d_yi": -53.49,
-      "avg_abs_daily_20d": 12.08,
-      "chg_1d": 3.08,
-      "chg_5d": -4.61,
-      "accel": -2.45,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "高速光模組",
-      "stocks": [
-        "3081",
-        "3234",
-        "3303",
-        "3450",
-        "4906",
-        "4979",
-        "6177",
-        "6207",
-        "6588",
-        "7717",
-        "8121"
-      ],
-      "net_1d_yi": 0.6,
-      "net_5d_yi": -27.28,
-      "net_20d_yi": 7.38,
-      "avg_abs_daily_20d": 5.63,
-      "chg_1d": 1.28,
-      "chg_5d": -1.36,
-      "accel": -5.82,
+      "net_5d_yi": -25.44,
+      "net_20d_yi": -66.04,
+      "avg_abs_daily_20d": 12.22,
+      "chg_1d": 2.02,
+      "chg_5d": -4.85,
+      "accel": -1.79,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1409,11 +1388,62 @@
       ],
       "net_1d_yi": -0.83,
       "net_5d_yi": -28.62,
-      "net_20d_yi": 6.25,
-      "avg_abs_daily_20d": 16.73,
+      "net_20d_yi": 7.99,
+      "avg_abs_daily_20d": 16.64,
       "chg_1d": 0.94,
       "chg_5d": -2.63,
-      "accel": -6.04,
+      "accel": -6.12,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "矽晶圓",
+      "stocks": [
+        "3016",
+        "3105",
+        "3532",
+        "5483",
+        "6182",
+        "6488"
+      ],
+      "net_1d_yi": 0.58,
+      "net_5d_yi": -30.5,
+      "net_20d_yi": 33.15,
+      "avg_abs_daily_20d": 11.51,
+      "chg_1d": 3.85,
+      "chg_5d": -8.48,
+      "accel": -7.76,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "記憶體模組",
+      "stocks": [
+        "2344",
+        "2396",
+        "2408",
+        "2451",
+        "3260",
+        "3265",
+        "3317",
+        "3474",
+        "4967",
+        "4973",
+        "5289",
+        "5388",
+        "5469",
+        "8271",
+        "9102"
+      ],
+      "net_1d_yi": 7.03,
+      "net_5d_yi": -32.44,
+      "net_20d_yi": 107.34,
+      "avg_abs_daily_20d": 19.98,
+      "chg_1d": 2.68,
+      "chg_5d": -3.02,
+      "accel": -11.85,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1443,42 +1473,12 @@
         "6505"
       ],
       "net_1d_yi": -4.65,
-      "net_5d_yi": -32.87,
-      "net_20d_yi": -120.14,
-      "avg_abs_daily_20d": 18.42,
-      "chg_1d": 2.37,
-      "chg_5d": -0.3,
-      "accel": -0.57,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "記憶體模組",
-      "stocks": [
-        "2344",
-        "2396",
-        "2408",
-        "2451",
-        "3260",
-        "3265",
-        "3317",
-        "3474",
-        "4967",
-        "4973",
-        "5289",
-        "5388",
-        "5469",
-        "8271",
-        "9102"
-      ],
-      "net_1d_yi": 7.03,
-      "net_5d_yi": -33.75,
-      "net_20d_yi": 129.33,
-      "avg_abs_daily_20d": 19.77,
-      "chg_1d": 2.58,
-      "chg_5d": -3.79,
-      "accel": -13.22,
+      "net_5d_yi": -32.85,
+      "net_20d_yi": -116.22,
+      "avg_abs_daily_20d": 18.22,
+      "chg_1d": 2.42,
+      "chg_5d": -0.33,
+      "accel": -0.76,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1509,12 +1509,12 @@
         "6407"
       ],
       "net_1d_yi": 10.61,
-      "net_5d_yi": -35.41,
-      "net_20d_yi": -23.17,
-      "avg_abs_daily_20d": 14.1,
-      "chg_1d": 1.24,
-      "chg_5d": -4.82,
-      "accel": -5.92,
+      "net_5d_yi": -35.12,
+      "net_20d_yi": -13.79,
+      "avg_abs_daily_20d": 13.47,
+      "chg_1d": 2.04,
+      "chg_5d": -6.29,
+      "accel": -6.33,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1540,12 +1540,12 @@
         "8039"
       ],
       "net_1d_yi": -14.33,
-      "net_5d_yi": -35.53,
-      "net_20d_yi": 7.23,
-      "avg_abs_daily_20d": 20.24,
-      "chg_1d": 1.81,
-      "chg_5d": -5.53,
-      "accel": -7.47,
+      "net_5d_yi": -35.52,
+      "net_20d_yi": 10.6,
+      "avg_abs_daily_20d": 20.07,
+      "chg_1d": 1.85,
+      "chg_5d": -5.88,
+      "accel": -7.63,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1569,40 +1569,11 @@
       ],
       "net_1d_yi": -9.79,
       "net_5d_yi": -42.17,
-      "net_20d_yi": -242.01,
-      "avg_abs_daily_20d": 17.42,
+      "net_20d_yi": -246.24,
+      "avg_abs_daily_20d": 17.2,
       "chg_1d": 1.91,
       "chg_5d": -3.03,
-      "accel": 3.67,
-      "category": "red",
-      "is_bottom_fishing": false,
-      "bottom_score": 0
-    },
-    {
-      "name": "PCB 載板",
-      "stocks": [
-        "2367",
-        "3021",
-        "3037",
-        "3044",
-        "3149",
-        "3189",
-        "3294",
-        "6141",
-        "6155",
-        "6201",
-        "6213",
-        "6224",
-        "8046",
-        "8213"
-      ],
-      "net_1d_yi": -32.01,
-      "net_5d_yi": -46.5,
-      "net_20d_yi": -246.73,
-      "avg_abs_daily_20d": 21.65,
-      "chg_1d": 0.96,
-      "chg_5d": -7.61,
-      "accel": 3.04,
+      "accel": 3.88,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1632,12 +1603,41 @@
         "8150"
       ],
       "net_1d_yi": -0.85,
-      "net_5d_yi": -48.3,
-      "net_20d_yi": -123.8,
-      "avg_abs_daily_20d": 16.93,
-      "chg_1d": 2.6,
-      "chg_5d": -4.56,
-      "accel": -3.47,
+      "net_5d_yi": -45.72,
+      "net_20d_yi": -124.19,
+      "avg_abs_daily_20d": 17.12,
+      "chg_1d": 2.17,
+      "chg_5d": -5.21,
+      "accel": -2.93,
+      "category": "red",
+      "is_bottom_fishing": false,
+      "bottom_score": 0
+    },
+    {
+      "name": "PCB 載板",
+      "stocks": [
+        "2367",
+        "3021",
+        "3037",
+        "3044",
+        "3149",
+        "3189",
+        "3294",
+        "6141",
+        "6155",
+        "6201",
+        "6213",
+        "6224",
+        "8046",
+        "8213"
+      ],
+      "net_1d_yi": -32.01,
+      "net_5d_yi": -46.48,
+      "net_20d_yi": -202.48,
+      "avg_abs_daily_20d": 19.44,
+      "chg_1d": 0.56,
+      "chg_5d": -8.39,
+      "accel": 0.83,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1664,12 +1664,12 @@
         "8086"
       ],
       "net_1d_yi": 50.16,
-      "net_5d_yi": -62.78,
-      "net_20d_yi": -115.18,
-      "avg_abs_daily_20d": 46.4,
-      "chg_1d": 1.13,
-      "chg_5d": -1.31,
-      "accel": -6.8,
+      "net_5d_yi": -62.1,
+      "net_20d_yi": -111.91,
+      "avg_abs_daily_20d": 46.14,
+      "chg_1d": 1.37,
+      "chg_5d": 1.14,
+      "accel": -6.83,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1691,11 +1691,11 @@
       ],
       "net_1d_yi": -93.82,
       "net_5d_yi": -720.11,
-      "net_20d_yi": -2395.79,
-      "avg_abs_daily_20d": 149.16,
-      "chg_1d": 2.46,
-      "chg_5d": -4.53,
-      "accel": -24.23,
+      "net_20d_yi": -2263.7,
+      "avg_abs_daily_20d": 142.74,
+      "chg_1d": 2.3,
+      "chg_5d": -4.57,
+      "accel": -30.84,
       "category": "red",
       "is_bottom_fishing": false,
       "bottom_score": 0
@@ -1888,11 +1888,11 @@
     },
     "1580": {
       "name": "新麥",
-      "price": 93.7,
-      "chg_1d": 0.54,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "1583": {
       "name": "程泰",
@@ -2104,11 +2104,11 @@
     },
     "1781": {
       "name": "合世",
-      "price": 7.47,
-      "chg_1d": -2.86,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "1802": {
       "name": "台玻",
@@ -3048,19 +3048,19 @@
     },
     "2640": {
       "name": "大車隊",
-      "price": 141,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "2641": {
       "name": "正德",
-      "price": 15.45,
-      "chg_1d": 0.65,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "2642": {
       "name": "宅配通",
@@ -3072,11 +3072,11 @@
     },
     "2643": {
       "name": "捷迅",
-      "price": 67.1,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "2645": {
       "name": "長榮航太",
@@ -3496,11 +3496,11 @@
     },
     "3081": {
       "name": "聯亞",
-      "price": 1690,
-      "chg_1d": -0.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3085": {
       "name": "新零售",
@@ -3512,11 +3512,11 @@
     },
     "3088": {
       "name": "艾訊",
-      "price": 104,
-      "chg_1d": 2.46,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3089": {
       "name": "億杰",
@@ -3536,19 +3536,19 @@
     },
     "3105": {
       "name": "穩懋",
-      "price": 565,
-      "chg_1d": 0.71,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3128": {
       "name": "昇銳",
-      "price": 15.7,
-      "chg_1d": 1.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3130": {
       "name": "一零四",
@@ -3560,11 +3560,11 @@
     },
     "3131": {
       "name": "弘塑",
-      "price": 1465,
-      "chg_1d": 1.38,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3138": {
       "name": "耀登",
@@ -3600,11 +3600,11 @@
     },
     "3162": {
       "name": "精確",
-      "price": 59.5,
-      "chg_1d": 3.84,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3167": {
       "name": "大量",
@@ -3632,11 +3632,11 @@
     },
     "3211": {
       "name": "順達",
-      "price": 185,
-      "chg_1d": 2.78,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3214": {
       "name": "元砷",
@@ -3647,20 +3647,20 @@
       "quoteStatus": "missing"
     },
     "3221": {
-      "name": "台嘉碩",
-      "price": 39,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "name": "3221",
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3227": {
       "name": "原相",
-      "price": 191.5,
-      "chg_1d": 0.52,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3231": {
       "name": "緯創",
@@ -3672,11 +3672,11 @@
     },
     "3234": {
       "name": "光環",
-      "price": 128,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3257": {
       "name": "虹冠電",
@@ -3688,59 +3688,59 @@
     },
     "3259": {
       "name": "鑫創",
-      "price": 6.41,
-      "chg_1d": -3.9,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3260": {
       "name": "威剛",
-      "price": 276,
-      "chg_1d": 2.6,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3264": {
       "name": "欣銓",
-      "price": 161,
-      "chg_1d": 5.23,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3265": {
       "name": "台星科",
-      "price": 122,
-      "chg_1d": 2.09,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3276": {
       "name": "宇環",
-      "price": 11.55,
-      "chg_1d": 1.32,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3289": {
       "name": "宜特",
-      "price": 111,
-      "chg_1d": 9.9,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3294": {
       "name": "英濟",
-      "price": 23.8,
-      "chg_1d": 5.78,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3296": {
       "name": "勝德",
@@ -3752,11 +3752,11 @@
     },
     "3303": {
       "name": "岱稜",
-      "price": 48.85,
-      "chg_1d": 0.51,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3315": {
       "name": "宣昶",
@@ -3768,27 +3768,27 @@
     },
     "3317": {
       "name": "尼克森",
-      "price": 41.85,
-      "chg_1d": 3.85,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3322": {
       "name": "建舜電",
-      "price": 7.09,
-      "chg_1d": -0.14,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3324": {
       "name": "雙鴻",
-      "price": 906,
-      "chg_1d": 2.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3338": {
       "name": "泰碩",
@@ -3816,19 +3816,19 @@
     },
     "3372": {
       "name": "典範",
-      "price": 11.65,
-      "chg_1d": 1.3,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3374": {
       "name": "精材",
-      "price": 324.5,
-      "chg_1d": 2.04,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3380": {
       "name": "明泰",
@@ -3848,11 +3848,11 @@
     },
     "3390": {
       "name": "旭軟",
-      "price": 16.7,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3406": {
       "name": "玉晶光",
@@ -3880,11 +3880,11 @@
     },
     "3444": {
       "name": "利機",
-      "price": 60.2,
-      "chg_1d": -0.33,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3447": {
       "name": "展達",
@@ -3904,27 +3904,27 @@
     },
     "3455": {
       "name": "由田",
-      "price": 143.5,
-      "chg_1d": 3.61,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3465": {
       "name": "進泰電子",
-      "price": 23.55,
-      "chg_1d": 3.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3467": {
       "name": "台灣精材",
-      "price": 51.2,
-      "chg_1d": 3.23,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3474": {
       "name": "華亞科",
@@ -3944,19 +3944,19 @@
     },
     "3484": {
       "name": "崧騰",
-      "price": 38.55,
-      "chg_1d": 0.26,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3491": {
       "name": "昇達科",
-      "price": 1555,
-      "chg_1d": 0.32,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3504": {
       "name": "揚明光",
@@ -3984,11 +3984,11 @@
     },
     "3526": {
       "name": "凡甲",
-      "price": 209.5,
-      "chg_1d": 2.2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3528": {
       "name": "安馳",
@@ -4000,11 +4000,11 @@
     },
     "3529": {
       "name": "力旺",
-      "price": 3220,
-      "chg_1d": 3.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3532": {
       "name": "台勝科",
@@ -4032,11 +4032,11 @@
     },
     "3540": {
       "name": "曜越",
-      "price": 20,
-      "chg_1d": 0.5,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3561": {
       "name": "昇陽光電",
@@ -4072,11 +4072,11 @@
     },
     "3587": {
       "name": "閎康",
-      "price": 172.5,
-      "chg_1d": 3.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3593": {
       "name": "力銘",
@@ -4088,11 +4088,11 @@
     },
     "3594": {
       "name": "磐儀",
-      "price": 40.5,
-      "chg_1d": 2.02,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3596": {
       "name": "智易",
@@ -4112,27 +4112,27 @@
     },
     "3611": {
       "name": "鼎翰",
-      "price": 178.5,
-      "chg_1d": 1.42,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3615": {
       "name": "安可",
-      "price": 26.45,
-      "chg_1d": 2.72,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3625": {
       "name": "西勝",
-      "price": 13.8,
-      "chg_1d": 4.15,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3627": {
       "name": "華信科",
@@ -4144,43 +4144,43 @@
     },
     "3628": {
       "name": "盈正",
-      "price": 59.6,
-      "chg_1d": 2.05,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3630": {
       "name": "新鉅科",
-      "price": 20.35,
-      "chg_1d": 3.83,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3631": {
       "name": "晟楠",
-      "price": 38.5,
-      "chg_1d": 0.26,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3632": {
       "name": "研勤",
-      "price": 13.05,
-      "chg_1d": 1.16,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3646": {
       "name": "艾恩特",
-      "price": 24.4,
-      "chg_1d": 1.24,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3653": {
       "name": "健策",
@@ -4208,11 +4208,11 @@
     },
     "3680": {
       "name": "家登",
-      "price": 379.5,
-      "chg_1d": 3.97,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3682": {
       "name": "亞太電",
@@ -4224,27 +4224,27 @@
     },
     "3687": {
       "name": "歐買尬",
-      "price": 41.1,
-      "chg_1d": 0.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3691": {
       "name": "碩禾",
-      "price": 119,
-      "chg_1d": -7.39,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3693": {
       "name": "營邦",
-      "price": 487,
-      "chg_1d": 1.88,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3698": {
       "name": "隆達",
@@ -4280,11 +4280,11 @@
     },
     "3707": {
       "name": "漢磊",
-      "price": 48.15,
-      "chg_1d": 2.34,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3708": {
       "name": "上緯投控",
@@ -4296,11 +4296,11 @@
     },
     "3709": {
       "name": "鑫聯大投控",
-      "price": 49.7,
-      "chg_1d": 3.97,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "3711": {
       "name": "日月光投控",
@@ -4344,19 +4344,19 @@
     },
     "4543": {
       "name": "萬在",
-      "price": 21.1,
-      "chg_1d": 0.48,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4563": {
       "name": "百德",
-      "price": 53.4,
-      "chg_1d": 0.95,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4578": {
       "name": "總格精密",
@@ -4368,11 +4368,11 @@
     },
     "4580": {
       "name": "捷流閥業",
-      "price": 76.5,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4581": {
       "name": "光隆精密-KY",
@@ -4400,11 +4400,11 @@
     },
     "4721": {
       "name": "美琪瑪",
-      "price": 57.8,
-      "chg_1d": 1.4,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4722": {
       "name": "國精化",
@@ -4416,11 +4416,11 @@
     },
     "4749": {
       "name": "新應材",
-      "price": 630,
-      "chg_1d": -0.79,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4763": {
       "name": "材料*-KY",
@@ -4456,11 +4456,11 @@
     },
     "4931": {
       "name": "新盛力",
-      "price": 149.5,
-      "chg_1d": 2.75,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4938": {
       "name": "和碩",
@@ -4496,19 +4496,19 @@
     },
     "4951": {
       "name": "精拓科",
-      "price": 77.9,
-      "chg_1d": 2.64,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4953": {
-      "name": "緯致",
-      "price": 118,
-      "chg_1d": 3.96,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "name": "緯軟",
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4958": {
       "name": "臻鼎-KY",
@@ -4536,11 +4536,11 @@
     },
     "4966": {
       "name": "譜瑞-KY",
-      "price": 378.5,
-      "chg_1d": 1.34,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4967": {
       "name": "十銓",
@@ -4560,19 +4560,19 @@
     },
     "4971": {
       "name": "IET-KY",
-      "price": 310.5,
-      "chg_1d": 0.81,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4973": {
       "name": "廣穎",
-      "price": 100.5,
-      "chg_1d": 1.52,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4977": {
       "name": "眾達-KY",
@@ -4584,11 +4584,11 @@
     },
     "4979": {
       "name": "華星光",
-      "price": 329.5,
-      "chg_1d": -2.66,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4980": {
       "name": "佐臻",
@@ -4608,11 +4608,11 @@
     },
     "4995": {
       "name": "晶達",
-      "price": 38.8,
-      "chg_1d": 0.78,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "4999": {
       "name": "鑫禾",
@@ -4624,59 +4624,59 @@
     },
     "5201": {
       "name": "凱衛",
-      "price": 26.55,
-      "chg_1d": 2.12,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5202": {
       "name": "力新",
-      "price": 15.85,
-      "chg_1d": 0.96,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5205": {
       "name": "中茂",
-      "price": 18.4,
-      "chg_1d": 6.98,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5210": {
       "name": "寶碩",
-      "price": 27.1,
-      "chg_1d": -0.73,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5211": {
       "name": "蒙恬",
-      "price": 17,
-      "chg_1d": 1.49,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5212": {
-      "name": "凌網",
-      "price": 48.95,
-      "chg_1d": -1.41,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "name": "凌笛",
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5220": {
       "name": "萬達光電",
-      "price": 17.8,
-      "chg_1d": 2.59,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5222": {
       "name": "全訊",
@@ -4688,27 +4688,27 @@
     },
     "5227": {
       "name": "立凱-KY",
-      "price": 23.7,
-      "chg_1d": -0.42,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5228": {
       "name": "鈺鎧",
-      "price": 34.3,
-      "chg_1d": 2.24,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5230": {
       "name": "雷笛克光學",
-      "price": 28.8,
-      "chg_1d": -0.69,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5234": {
       "name": "達興材料",
@@ -4752,11 +4752,11 @@
     },
     "5245": {
       "name": "智晶",
-      "price": 14.7,
-      "chg_1d": 3.89,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5248": {
       "name": "景傳",
@@ -4768,11 +4768,11 @@
     },
     "5251": {
       "name": "天鉞電",
-      "price": 19.05,
-      "chg_1d": 2.14,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5254": {
       "name": "欣訊科技",
@@ -4816,19 +4816,19 @@
     },
     "5272": {
       "name": "笙科",
-      "price": 13.1,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5274": {
       "name": "信驊",
-      "price": 11915,
-      "chg_1d": 4.2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5277": {
       "name": "葳天",
@@ -4840,11 +4840,11 @@
     },
     "5278": {
       "name": "尚凡*",
-      "price": 23.3,
-      "chg_1d": -0.21,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5280": {
       "name": "F-敦泰",
@@ -4880,27 +4880,27 @@
     },
     "5287": {
       "name": "數字",
-      "price": 121.5,
-      "chg_1d": 1.67,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5289": {
       "name": "宜鼎",
-      "price": 798,
-      "chg_1d": 2.18,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5291": {
       "name": "邑昇",
-      "price": 42.7,
-      "chg_1d": 1.79,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5297": {
       "name": "廣化",
@@ -4912,19 +4912,19 @@
     },
     "5299": {
       "name": "杰力",
-      "price": 71.1,
-      "chg_1d": 0.85,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5302": {
       "name": "太欣",
-      "price": 7.45,
-      "chg_1d": 0.27,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5306": {
       "name": "桂盟",
@@ -4936,27 +4936,27 @@
     },
     "5309": {
       "name": "系統電",
-      "price": 48.2,
-      "chg_1d": 4.33,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5321": {
       "name": "美而快",
-      "price": 42.5,
-      "chg_1d": -0.23,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5328": {
       "name": "華容",
-      "price": 35.3,
-      "chg_1d": 2.77,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5346": {
       "name": "力晶積成",
@@ -4968,11 +4968,11 @@
     },
     "5347": {
       "name": "世界",
-      "price": 119,
-      "chg_1d": 3.03,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5349": {
       "name": "先豐",
@@ -4984,11 +4984,11 @@
     },
     "5351": {
       "name": "鈺創",
-      "price": 92.6,
-      "chg_1d": 4.04,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5371": {
       "name": "中光電",
@@ -5016,27 +5016,27 @@
     },
     "5392": {
       "name": "能率",
-      "price": 32.3,
-      "chg_1d": 6.95,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5425": {
       "name": "台半",
-      "price": 68.1,
-      "chg_1d": 2.56,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5432": {
       "name": "新門",
-      "price": 133,
-      "chg_1d": 1.92,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5434": {
       "name": "崇越",
@@ -5048,27 +5048,27 @@
     },
     "5439": {
       "name": "高技",
-      "price": 123,
-      "chg_1d": 2.07,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5443": {
       "name": "均豪",
-      "price": 77.5,
-      "chg_1d": 3.89,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5457": {
       "name": "宣德",
-      "price": 28.2,
-      "chg_1d": -0.7,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5469": {
       "name": "瀚宇博",
@@ -5088,19 +5088,19 @@
     },
     "5478": {
       "name": "智冠",
-      "price": 96.4,
-      "chg_1d": -0.21,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5483": {
       "name": "中美晶",
-      "price": 146,
-      "chg_1d": 2.82,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5484": {
       "name": "慧友",
@@ -5112,43 +5112,43 @@
     },
     "5487": {
       "name": "通泰",
-      "price": 27.8,
-      "chg_1d": 2.21,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5488": {
       "name": "松普",
-      "price": 9.89,
-      "chg_1d": 0.71,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5489": {
       "name": "彩富",
-      "price": 40.95,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5493": {
       "name": "三聯",
-      "price": 77.7,
-      "chg_1d": 4.58,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5536": {
       "name": "聖暉*",
-      "price": 729,
-      "chg_1d": 9.95,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5601": {
       "name": "台聯櫃",
@@ -5160,11 +5160,11 @@
     },
     "5603": {
       "name": "陸海",
-      "price": 13.5,
-      "chg_1d": -0.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5607": {
       "name": "遠雄港",
@@ -5184,11 +5184,11 @@
     },
     "5609": {
       "name": "中菲行",
-      "price": 78,
-      "chg_1d": 0.78,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5876": {
       "name": "上海商銀",
@@ -5208,43 +5208,43 @@
     },
     "5903": {
       "name": "全家",
-      "price": 189,
-      "chg_1d": 0.53,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "5904": {
-      "name": "寶雅*",
-      "price": 70.5,
-      "chg_1d": 2.62,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "name": "寶雅",
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6103": {
       "name": "合邦",
-      "price": 28.9,
-      "chg_1d": -0.17,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6104": {
       "name": "創惟",
-      "price": 64.1,
-      "chg_1d": 1.58,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6111": {
       "name": "光聚晶電",
-      "price": 30.8,
-      "chg_1d": 1.65,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6112": {
       "name": "邁達特",
@@ -5256,11 +5256,11 @@
     },
     "6114": {
       "name": "久威",
-      "price": 20.1,
-      "chg_1d": 0.25,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6115": {
       "name": "鎰勝",
@@ -5296,43 +5296,43 @@
     },
     "6121": {
       "name": "新普",
-      "price": 280,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6123": {
       "name": "上奇",
-      "price": 39.05,
-      "chg_1d": 0.13,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6124": {
       "name": "業強",
-      "price": 22.55,
-      "chg_1d": 0.22,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6125": {
       "name": "廣運",
-      "price": 36.1,
-      "chg_1d": 5.4,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6126": {
       "name": "信音",
-      "price": 23.6,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6128": {
       "name": "上福",
@@ -5360,11 +5360,11 @@
     },
     "6134": {
       "name": "萬旭",
-      "price": 24.95,
-      "chg_1d": 1.01,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6136": {
       "name": "富爾特",
@@ -5376,11 +5376,11 @@
     },
     "6138": {
       "name": "茂達",
-      "price": 191.5,
-      "chg_1d": 2.41,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6139": {
       "name": "亞翔",
@@ -5392,11 +5392,11 @@
     },
     "6140": {
       "name": "訊達",
-      "price": 39.95,
-      "chg_1d": 4.86,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6141": {
       "name": "柏承",
@@ -5416,27 +5416,27 @@
     },
     "6146": {
       "name": "耕興",
-      "price": 208,
-      "chg_1d": 0.73,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6147": {
       "name": "頎邦",
-      "price": 140,
-      "chg_1d": 9.8,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6151": {
       "name": "晉倫",
-      "price": 31.35,
-      "chg_1d": 1.95,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6152": {
       "name": "百一",
@@ -5456,11 +5456,11 @@
     },
     "6154": {
       "name": "順發",
-      "price": 13.55,
-      "chg_1d": -0.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6155": {
       "name": "鈞寶",
@@ -5472,35 +5472,35 @@
     },
     "6156": {
       "name": "松上",
-      "price": 22.7,
-      "chg_1d": 3.18,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6158": {
       "name": "禾昌",
-      "price": 15.25,
-      "chg_1d": 0.66,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6161": {
       "name": "捷波",
-      "price": 49,
-      "chg_1d": 6.18,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6163": {
       "name": "華電網",
-      "price": 41.3,
-      "chg_1d": 7.97,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6165": {
       "name": "浪凡",
@@ -5512,27 +5512,27 @@
     },
     "6173": {
       "name": "信昌電",
-      "price": 160,
-      "chg_1d": 0.63,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6174": {
       "name": "安碁",
-      "price": 34.9,
-      "chg_1d": -0.14,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6175": {
       "name": "立敦",
-      "price": 46.65,
-      "chg_1d": 1.86,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6176": {
       "name": "瑞儀",
@@ -5552,11 +5552,11 @@
     },
     "6182": {
       "name": "合晶",
-      "price": 65.6,
-      "chg_1d": 4.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6183": {
       "name": "關貿",
@@ -5576,11 +5576,11 @@
     },
     "6185": {
       "name": "幃翔",
-      "price": 11.05,
-      "chg_1d": 5.24,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6189": {
       "name": "豐藝",
@@ -5592,11 +5592,11 @@
     },
     "6190": {
       "name": "萬泰科",
-      "price": 66.8,
-      "chg_1d": 0.15,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6191": {
       "name": "精成科",
@@ -5616,11 +5616,11 @@
     },
     "6194": {
       "name": "育富",
-      "price": 30.15,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6196": {
       "name": "帆宣",
@@ -5656,11 +5656,11 @@
     },
     "6204": {
       "name": "艾華",
-      "price": 67.8,
-      "chg_1d": 1.8,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6205": {
       "name": "詮欣",
@@ -5672,11 +5672,11 @@
     },
     "6207": {
       "name": "雷科",
-      "price": 79.3,
-      "chg_1d": 0.76,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6209": {
       "name": "今國光",
@@ -5688,11 +5688,11 @@
     },
     "6210": {
       "name": "慶生",
-      "price": 19.1,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6213": {
       "name": "聯茂",
@@ -5720,19 +5720,19 @@
     },
     "6217": {
       "name": "中探針",
-      "price": 96.7,
-      "chg_1d": 2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6223": {
       "name": "旺矽",
-      "price": 4420,
-      "chg_1d": 9.95,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6224": {
       "name": "聚鼎",
@@ -5752,11 +5752,11 @@
     },
     "6229": {
       "name": "研通",
-      "price": 19.95,
-      "chg_1d": 1.01,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6230": {
       "name": "尼得科超眾",
@@ -5768,35 +5768,35 @@
     },
     "6231": {
       "name": "系微",
-      "price": 185,
-      "chg_1d": 0.54,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6233": {
       "name": "旺玖",
-      "price": 23.1,
-      "chg_1d": 1.09,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6236": {
       "name": "中湛",
-      "price": 13.15,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6237": {
       "name": "驊訊",
-      "price": 23.25,
-      "chg_1d": 1.97,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6239": {
       "name": "力成",
@@ -5816,11 +5816,11 @@
     },
     "6244": {
       "name": "茂迪",
-      "price": 17.75,
-      "chg_1d": 3.2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6251": {
       "name": "定穎",
@@ -5848,27 +5848,27 @@
     },
     "6259": {
       "name": "百徽",
-      "price": 20.35,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6261": {
       "name": "久元",
-      "price": 59.6,
-      "chg_1d": 1.19,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6266": {
       "name": "泰詠",
-      "price": 20.5,
-      "chg_1d": -0.49,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6269": {
       "name": "台郡",
@@ -5896,19 +5896,19 @@
     },
     "6274": {
       "name": "台燿",
-      "price": 663,
-      "chg_1d": 1.84,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6276": {
       "name": "安鈦克",
-      "price": 16.1,
-      "chg_1d": 3.54,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6277": {
       "name": "宏正",
@@ -5928,11 +5928,11 @@
     },
     "6279": {
       "name": "胡連",
-      "price": 95.5,
-      "chg_1d": 0.53,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6280": {
       "name": "崇貿",
@@ -5952,11 +5952,11 @@
     },
     "6284": {
       "name": "佳邦",
-      "price": 59.3,
-      "chg_1d": -0.67,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6285": {
       "name": "啟碁",
@@ -5992,27 +5992,27 @@
     },
     "6290": {
       "name": "良維",
-      "price": 173,
-      "chg_1d": 4.22,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6291": {
       "name": "沛亨",
-      "price": 236.5,
-      "chg_1d": 1.28,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6292": {
       "name": "迅德",
-      "price": 46.9,
-      "chg_1d": -2.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6403": {
       "name": "群登",
@@ -6048,11 +6048,11 @@
     },
     "6411": {
       "name": "晶焱",
-      "price": 56.5,
-      "chg_1d": 1.62,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6412": {
       "name": "群電",
@@ -6072,27 +6072,27 @@
     },
     "6417": {
       "name": "韋僑",
-      "price": 90,
-      "chg_1d": -4.15,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6418": {
       "name": "詠昇",
-      "price": 40,
-      "chg_1d": 6.38,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6419": {
       "name": "京晨科",
-      "price": 108,
-      "chg_1d": 1.41,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6422": {
       "name": "君耀-KY",
@@ -6120,11 +6120,11 @@
     },
     "6432": {
       "name": "今展科",
-      "price": 42.75,
-      "chg_1d": 3.76,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6434": {
       "name": "達輝光電",
@@ -6136,11 +6136,11 @@
     },
     "6435": {
       "name": "大中",
-      "price": 172.5,
-      "chg_1d": 2.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6443": {
       "name": "元晶",
@@ -6160,19 +6160,19 @@
     },
     "6462": {
       "name": "神盾",
-      "price": 73,
-      "chg_1d": 1.39,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6470": {
       "name": "宇智",
-      "price": 44.2,
-      "chg_1d": 0.45,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6473": {
       "name": "美賣*",
@@ -6192,19 +6192,19 @@
     },
     "6485": {
       "name": "點序",
-      "price": 53.4,
-      "chg_1d": 0.38,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6488": {
       "name": "環球晶",
-      "price": 549,
-      "chg_1d": 3.58,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6495": {
       "name": "納諾*-KY",
@@ -6216,11 +6216,11 @@
     },
     "6498": {
       "name": "久禾光",
-      "price": 43.2,
-      "chg_1d": 1.17,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6505": {
       "name": "台塑化",
@@ -6232,11 +6232,11 @@
     },
     "6510": {
       "name": "精測",
-      "price": 2365,
-      "chg_1d": 3.73,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6512": {
       "name": "啟發電",
@@ -6264,27 +6264,27 @@
     },
     "6517": {
       "name": "保勝光學",
-      "price": 50.8,
-      "chg_1d": 3.46,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6530": {
       "name": "創威",
-      "price": 64,
-      "chg_1d": 1.11,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6532": {
       "name": "瑞耘",
-      "price": 83.1,
-      "chg_1d": 1.59,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6533": {
       "name": "晶心科",
@@ -6304,19 +6304,19 @@
     },
     "6538": {
       "name": "倉和",
-      "price": 227,
-      "chg_1d": 8.87,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6548": {
       "name": "長科*",
-      "price": 62,
-      "chg_1d": 0.98,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6555": {
       "name": "榮炭",
@@ -6328,11 +6328,11 @@
     },
     "6556": {
       "name": "勝品",
-      "price": 62.3,
-      "chg_1d": -0.48,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6558": {
       "name": "興能高",
@@ -6352,11 +6352,11 @@
     },
     "6560": {
       "name": "欣普羅",
-      "price": 28.25,
-      "chg_1d": 6.2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6563": {
       "name": "映智",
@@ -6376,11 +6376,11 @@
     },
     "6568": {
       "name": "宏觀",
-      "price": 97.5,
-      "chg_1d": 1.35,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6573": {
       "name": "虹揚-KY",
@@ -6408,43 +6408,43 @@
     },
     "6584": {
       "name": "南俊國際",
-      "price": 280.5,
-      "chg_1d": 0.54,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6588": {
       "name": "東典光電",
-      "price": 79.7,
-      "chg_1d": 0.25,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6590": {
       "name": "普鴻",
-      "price": 154.5,
-      "chg_1d": 9.96,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6603": {
       "name": "富強鑫",
-      "price": 19,
-      "chg_1d": 2.7,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6604": {
       "name": "儒億",
-      "price": 22.35,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6606": {
       "name": "建德工業",
@@ -6456,27 +6456,27 @@
     },
     "6609": {
       "name": "瀧澤科",
-      "price": 45.75,
-      "chg_1d": 6.27,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6624": {
       "name": "萬年清",
-      "price": 34,
-      "chg_1d": 1.8,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6640": {
       "name": "均華",
-      "price": 703,
-      "chg_1d": 3.38,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6641": {
       "name": "基士德-KY",
@@ -6488,11 +6488,11 @@
     },
     "6643": {
       "name": "M31",
-      "price": 313.5,
-      "chg_1d": 0.16,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6669": {
       "name": "緯穎",
@@ -6528,11 +6528,11 @@
     },
     "6690": {
       "name": "安碁資訊",
-      "price": 325,
-      "chg_1d": 4.17,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6692": {
       "name": "進能服",
@@ -6560,19 +6560,19 @@
     },
     "6727": {
       "name": "亞泰金屬",
-      "price": 296.5,
-      "chg_1d": 4.4,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6741": {
       "name": "91APP*-KY",
-      "price": 40.1,
-      "chg_1d": -0.87,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6753": {
       "name": "龍德造船",
@@ -6584,11 +6584,11 @@
     },
     "6763": {
       "name": "綠界科技*",
-      "price": 31.55,
-      "chg_1d": -0.79,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6770": {
       "name": "力積電",
@@ -6616,11 +6616,11 @@
     },
     "6788": {
       "name": "華景電",
-      "price": 253,
-      "chg_1d": 0.2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6789": {
       "name": "采鈺",
@@ -6640,11 +6640,11 @@
     },
     "6803": {
       "name": "崑鼎",
-      "price": 247,
-      "chg_1d": -0.2,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6806": {
       "name": "森崴能源",
@@ -6656,11 +6656,11 @@
     },
     "6811": {
       "name": "宏碁資訊",
-      "price": 264.5,
-      "chg_1d": 0.76,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6833": {
       "name": "太康精密",
@@ -6696,11 +6696,11 @@
     },
     "6865": {
       "name": "偉康科技",
-      "price": 45.4,
-      "chg_1d": 2.02,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6868": {
       "name": "采威國際",
@@ -6736,27 +6736,27 @@
     },
     "6903": {
       "name": "巨漢",
-      "price": 226,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6910": {
       "name": "德鴻",
-      "price": 23.25,
-      "chg_1d": -0.64,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6913": {
       "name": "鴻呈",
-      "price": 121.5,
-      "chg_1d": 1.67,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6920": {
       "name": "恆勁科技",
@@ -6768,11 +6768,11 @@
     },
     "6925": {
       "name": "意藍",
-      "price": 115.5,
-      "chg_1d": 0.43,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6927": {
       "name": "聯合聚晶",
@@ -6824,11 +6824,11 @@
     },
     "6967": {
       "name": "汎瑋材料",
-      "price": 61.9,
-      "chg_1d": 0.81,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6969": {
       "name": "成信實業*-創",
@@ -6848,11 +6848,11 @@
     },
     "6983": {
       "name": "華洋精機",
-      "price": 229,
-      "chg_1d": -5.18,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "6987": {
       "name": "寶晶能源*",
@@ -6880,11 +6880,11 @@
     },
     "6997": {
       "name": "博弘",
-      "price": 66,
-      "chg_1d": 0.76,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7455": {
       "name": "樺緯物聯",
@@ -6920,11 +6920,11 @@
     },
     "7704": {
       "name": "明遠精密",
-      "price": 59.2,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7711": {
       "name": "永擎",
@@ -6936,27 +6936,27 @@
     },
     "7714": {
       "name": "創泓科技",
-      "price": 207,
-      "chg_1d": 9.52,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7716": {
       "name": "昱臺國際",
-      "price": 23.35,
-      "chg_1d": 1.52,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7717": {
       "name": "萊德光電-KY",
-      "price": 726,
-      "chg_1d": 6.76,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7732": {
       "name": "金興精密",
@@ -6968,11 +6968,11 @@
     },
     "7738": {
       "name": "東聯互動",
-      "price": 148.5,
-      "chg_1d": 0,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7758": {
       "name": "睿騰能源",
@@ -6992,11 +6992,11 @@
     },
     "7770": {
       "name": "君曜",
-      "price": 40.3,
-      "chg_1d": 0.75,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7786": {
       "name": "東方風能",
@@ -7016,19 +7016,19 @@
     },
     "7828": {
       "name": "創新服務",
-      "price": 1335,
-      "chg_1d": 4.3,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7856": {
       "name": "漢測",
-      "price": 1705,
-      "chg_1d": 7.23,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "7863": {
       "name": "中科物流",
@@ -7080,11 +7080,11 @@
     },
     "8027": {
       "name": "鈦昇",
-      "price": 119.5,
-      "chg_1d": 3.91,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8028": {
       "name": "昇陽半導體",
@@ -7104,11 +7104,11 @@
     },
     "8038": {
       "name": "長園科",
-      "price": 21.3,
-      "chg_1d": 1.19,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8039": {
       "name": "台虹",
@@ -7120,11 +7120,11 @@
     },
     "8044": {
       "name": "網家",
-      "price": 20.2,
-      "chg_1d": 4.66,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8046": {
       "name": "南電",
@@ -7136,43 +7136,43 @@
     },
     "8050": {
       "name": "廣積",
-      "price": 54.5,
-      "chg_1d": -1.27,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8054": {
       "name": "安國",
-      "price": 63.8,
-      "chg_1d": 0.95,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8067": {
       "name": "志旭",
-      "price": 11.5,
-      "chg_1d": -3.77,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8068": {
       "name": "全達",
-      "price": 13.4,
-      "chg_1d": 0.37,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8069": {
       "name": "元太",
-      "price": 137.5,
-      "chg_1d": 1.85,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8070": {
       "name": "長華*",
@@ -7184,11 +7184,11 @@
     },
     "8071": {
       "name": "能率網通",
-      "price": 15.5,
-      "chg_1d": 9.93,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8078": {
       "name": "華寶",
@@ -7208,11 +7208,11 @@
     },
     "8086": {
       "name": "宏捷科",
-      "price": 86.3,
-      "chg_1d": 0.94,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8104": {
       "name": "錸寶",
@@ -7224,35 +7224,35 @@
     },
     "8107": {
       "name": "大億金茂",
-      "price": 10.15,
-      "chg_1d": 0.5,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8109": {
       "name": "博大",
-      "price": 125.5,
-      "chg_1d": -0.79,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8111": {
       "name": "立碁",
-      "price": 61.3,
-      "chg_1d": 0.49,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8121": {
       "name": "越峰",
-      "price": 20.05,
-      "chg_1d": 0.75,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8131": {
       "name": "福懋科",
@@ -7272,11 +7272,11 @@
     },
     "8155": {
       "name": "博智",
-      "price": 173.5,
-      "chg_1d": -1.7,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8162": {
       "name": "微矽電子-創",
@@ -7312,11 +7312,11 @@
     },
     "8234": {
       "name": "新漢",
-      "price": 66,
-      "chg_1d": 4.76,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8261": {
       "name": "富鼎",
@@ -7336,11 +7336,11 @@
     },
     "8299": {
       "name": "群聯",
-      "price": 1665,
-      "chg_1d": 1.22,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8341": {
       "name": "日友",
@@ -7368,11 +7368,11 @@
     },
     "8423": {
       "name": "保綠-KY",
-      "price": 17.25,
-      "chg_1d": -0.29,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8443": {
       "name": "阿瘦",
@@ -7391,12 +7391,12 @@
       "quoteStatus": "ok"
     },
     "8472": {
-      "name": "納維康",
-      "price": 62.7,
-      "chg_1d": -1.1,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "name": "夠麻吉",
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "8473": {
       "name": "山林水",
@@ -7416,11 +7416,11 @@
     },
     "8477": {
       "name": "創業家",
-      "price": 13.75,
-      "chg_1d": 10,
-      "net_1d_yi": 0,
-      "market": "TPEX",
-      "quoteStatus": "ok"
+      "price": null,
+      "chg_1d": null,
+      "net_1d_yi": null,
+      "market": null,
+      "quoteStatus": "missing"
     },
     "9102": {
       "name": "東亞科",
@@ -7476,29 +7476,29 @@
     {
       "source": "twse-chip",
       "ok": true,
-      "okCount": 20,
-      "failCount": 0,
-      "rows": 21705,
+      "okCount": 19,
+      "failCount": 1,
+      "rows": 20612,
       "lastOkDate": "2026-12-10",
-      "lastError": null
+      "lastError": "This operation was aborted"
     },
     {
       "source": "tpex-price",
       "ok": true,
-      "okCount": 18,
-      "failCount": 2,
-      "rows": 15659,
-      "lastOkDate": "2026-12-10",
+      "okCount": 16,
+      "failCount": 4,
+      "rows": 13927,
+      "lastOkDate": "2026-12-09",
       "lastError": "This operation was aborted"
     },
     {
       "source": "tpex-chip",
       "ok": true,
-      "okCount": 17,
-      "failCount": 3,
-      "rows": 13242,
-      "lastOkDate": "2026-12-09",
-      "lastError": "HTTP 525"
+      "okCount": 20,
+      "failCount": 0,
+      "rows": 15530,
+      "lastOkDate": "2026-12-10",
+      "lastError": null
     },
     {
       "source": "twse-index",
