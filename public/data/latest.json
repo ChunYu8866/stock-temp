@@ -1712,7 +1712,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 56,
       "volume": 23153
     },
@@ -1726,7 +1726,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 222.5,
       "volume": 83452
     },
@@ -1740,7 +1740,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.97,
       "volume": 1426
     },
@@ -1754,7 +1754,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.65,
       "volume": 552
     },
@@ -1768,7 +1768,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.94,
       "volume": 743
     },
@@ -1782,7 +1782,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10.15,
       "volume": 1088
     },
@@ -1796,7 +1796,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.6,
       "volume": 26
     },
@@ -1810,7 +1810,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 24.45,
       "volume": 297
     },
@@ -1824,7 +1824,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.5,
       "volume": 13835
     },
@@ -1838,7 +1838,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 7.06,
       "volume": 125
     },
@@ -1852,7 +1852,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 155.5,
       "volume": 527
     },
@@ -1874,7 +1874,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 134.5,
       "volume": 1227
     },
@@ -1888,7 +1888,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 483,
       "volume": 1001
     },
@@ -1902,7 +1902,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.5,
       "volume": 24
     },
@@ -1916,23 +1916,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10.35,
       "volume": 427
     },
     "1530": {
       "name": "亞崴",
-      "price": 24.4,
-      "chg_1d": -3.17,
+      "price": 24.45,
+      "chg_1d": 0.2,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 25.2,
-      "volume": 67311
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 24.4,
+      "volume": 4536
     },
     "1532": {
       "name": "勤美",
@@ -1944,7 +1944,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.95,
       "volume": 151
     },
@@ -1958,7 +1958,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.8,
       "volume": 99
     },
@@ -1972,23 +1972,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40.5,
       "volume": 49
     },
     "1537": {
       "name": "廣隆",
-      "price": 111.5,
+      "price": 111,
       "chg_1d": -0.45,
       "net_1d_yi": -0.01,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 112,
-      "volume": 98124
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 111.5,
+      "volume": 17571
     },
     "1560": {
       "name": "中砂",
@@ -2000,7 +2000,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 634,
       "volume": 1646
     },
@@ -2014,7 +2014,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50.3,
       "volume": 257
     },
@@ -2028,7 +2028,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 93,
       "volume": 39
     },
@@ -2042,7 +2042,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 43.15,
       "volume": 10
     },
@@ -2072,7 +2072,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 930,
       "volume": 570
     },
@@ -2086,7 +2086,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 107.5,
       "volume": 924
     },
@@ -2108,7 +2108,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30,
       "volume": 284
     },
@@ -2122,7 +2122,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.6,
       "volume": 88
     },
@@ -2136,7 +2136,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.8,
       "volume": 7774
     },
@@ -2158,7 +2158,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.35,
       "volume": 426
     },
@@ -2172,7 +2172,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.95,
       "volume": 1442
     },
@@ -2186,7 +2186,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.33,
       "volume": 292
     },
@@ -2200,7 +2200,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.6,
       "volume": 474
     },
@@ -2222,23 +2222,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.25,
       "volume": 16
     },
     "1626": {
       "name": "艾美特-KY",
-      "price": 9.07,
-      "chg_1d": -1.84,
+      "price": 9,
+      "chg_1d": -0.77,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 9.24,
-      "volume": 166978
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 9.07,
+      "volume": 7369
     },
     "1710": {
       "name": "東聯",
@@ -2250,7 +2250,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.95,
       "volume": 3060
     },
@@ -2264,7 +2264,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.55,
       "volume": 3477
     },
@@ -2278,7 +2278,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.35,
       "volume": 4243
     },
@@ -2300,7 +2300,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 48.5,
       "volume": 2927
     },
@@ -2314,7 +2314,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 7.73,
       "volume": 5047
     },
@@ -2328,7 +2328,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14,
       "volume": 311
     },
@@ -2342,7 +2342,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 35.65,
       "volume": 1663
     },
@@ -2356,7 +2356,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 134,
       "volume": 266
     },
@@ -2370,7 +2370,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 7.5,
       "volume": 9146
     },
@@ -2384,7 +2384,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.9,
       "volume": 206945
     },
@@ -2398,7 +2398,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 287.5,
       "volume": 3657
     },
@@ -2412,7 +2412,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 5875,
       "volume": 752
     },
@@ -2426,7 +2426,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 74.3,
       "volume": 312
     },
@@ -2440,7 +2440,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 61,
       "volume": 167
     },
@@ -2454,7 +2454,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.5,
       "volume": 1168
     },
@@ -2468,7 +2468,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 26.4,
       "volume": 540
     },
@@ -2482,7 +2482,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 124.5,
       "volume": 2181
     },
@@ -2496,7 +2496,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 26.3,
       "volume": 231
     },
@@ -2510,7 +2510,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 196.5,
       "volume": 12670
     },
@@ -2524,7 +2524,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 83.4,
       "volume": 75619
     },
@@ -2538,7 +2538,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 955,
       "volume": 12392
     },
@@ -2560,7 +2560,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 203.5,
       "volume": 50017
     },
@@ -2582,7 +2582,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 128.5,
       "volume": 5952
     },
@@ -2596,7 +2596,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 206,
       "volume": 22752
     },
@@ -2610,7 +2610,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10.45,
       "volume": 8149
     },
@@ -2624,7 +2624,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 24.2,
       "volume": 17415
     },
@@ -2646,7 +2646,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 331,
       "volume": 22415
     },
@@ -2660,7 +2660,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.9,
       "volume": 2113
     },
@@ -2674,7 +2674,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 2010,
       "volume": 26699
     },
@@ -2688,7 +2688,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17,
       "volume": 4065
     },
@@ -2710,7 +2710,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 61.4,
       "volume": 35484
     },
@@ -2724,7 +2724,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.3,
       "volume": 2266
     },
@@ -2746,7 +2746,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.45,
       "volume": 398
     },
@@ -2760,7 +2760,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 101,
       "volume": 59292
     },
@@ -2774,7 +2774,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1535,
       "volume": 6338
     },
@@ -2788,7 +2788,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 70.4,
       "volume": 2231
     },
@@ -2810,7 +2810,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.55,
       "volume": 3081
     },
@@ -2824,7 +2824,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.45,
       "volume": 7910
     },
@@ -2838,7 +2838,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 45,
       "volume": 2277
     },
@@ -2852,7 +2852,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.95,
       "volume": 9076
     },
@@ -2866,7 +2866,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 750,
       "volume": 3342
     },
@@ -2880,7 +2880,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1010,
       "volume": 3834
     },
@@ -2902,7 +2902,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39,
       "volume": 1589
     },
@@ -2916,7 +2916,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 47.25,
       "volume": 1290
     },
@@ -2930,7 +2930,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.4,
       "volume": 608
     },
@@ -2944,7 +2944,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 35.9,
       "volume": 10916
     },
@@ -2958,7 +2958,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 648,
       "volume": 18823
     },
@@ -2972,7 +2972,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.6,
       "volume": 1420
     },
@@ -2986,7 +2986,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 51.5,
       "volume": 10488
     },
@@ -3000,7 +3000,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 78.6,
       "volume": 909
     },
@@ -3014,7 +3014,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 226,
       "volume": 11771
     },
@@ -3028,7 +3028,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 119,
       "volume": 4276
     },
@@ -3042,7 +3042,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 643,
       "volume": 4673
     },
@@ -3056,7 +3056,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 261.5,
       "volume": 6776
     },
@@ -3070,7 +3070,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3590,
       "volume": 3322
     },
@@ -3100,7 +3100,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.6,
       "volume": 804
     },
@@ -3114,7 +3114,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 649,
       "volume": 5887
     },
@@ -3144,7 +3144,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 880,
       "volume": 2014
     },
@@ -3158,7 +3158,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.3,
       "volume": 3457
     },
@@ -3172,7 +3172,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 303,
       "volume": 39984
     },
@@ -3186,7 +3186,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.65,
       "volume": 116566
     },
@@ -3200,7 +3200,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 29.7,
       "volume": 278
     },
@@ -3222,7 +3222,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.85,
       "volume": 322
     },
@@ -3236,7 +3236,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 118.5,
       "volume": 755
     },
@@ -3250,7 +3250,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.1,
       "volume": 94
     },
@@ -3264,7 +3264,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.85,
       "volume": 1088
     },
@@ -3278,7 +3278,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.1,
       "volume": 3891
     },
@@ -3292,7 +3292,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.5,
       "volume": 155
     },
@@ -3306,17 +3306,17 @@
     },
     "2438": {
       "name": "翔耀",
-      "price": 13.95,
-      "chg_1d": -4.12,
+      "price": 13.65,
+      "chg_1d": -2.15,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 14.55,
-      "volume": 41034
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 13.95,
+      "volume": 17182
     },
     "2441": {
       "name": "超豐",
@@ -3328,7 +3328,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 91.5,
       "volume": 2299
     },
@@ -3342,7 +3342,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10.95,
       "volume": 271
     },
@@ -3380,7 +3380,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 163.5,
       "volume": 18723
     },
@@ -3394,7 +3394,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 218.5,
       "volume": 1402
     },
@@ -3416,7 +3416,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3485,
       "volume": 8394
     },
@@ -3430,7 +3430,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 299.5,
       "volume": 3876
     },
@@ -3452,7 +3452,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.7,
       "volume": 80
     },
@@ -3466,7 +3466,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.55,
       "volume": 147
     },
@@ -3480,7 +3480,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.2,
       "volume": 109
     },
@@ -3494,7 +3494,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 166.5,
       "volume": 15703
     },
@@ -3508,7 +3508,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 261.5,
       "volume": 1254
     },
@@ -3522,7 +3522,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 129,
       "volume": 1138
     },
@@ -3536,7 +3536,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 200.5,
       "volume": 884
     },
@@ -3566,7 +3566,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32.9,
       "volume": 1835
     },
@@ -3580,7 +3580,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.95,
       "volume": 225
     },
@@ -3594,7 +3594,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 213,
       "volume": 12736
     },
@@ -3632,7 +3632,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 4.79,
       "volume": 1301
     },
@@ -3646,7 +3646,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 251.5,
       "volume": 8344
     },
@@ -3660,7 +3660,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.6,
       "volume": 1533
     },
@@ -3674,7 +3674,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 67.2,
       "volume": 2346
     },
@@ -3688,23 +3688,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 54.3,
       "volume": 337
     },
     "2608": {
       "name": "嘉里大榮",
-      "price": 26.3,
-      "chg_1d": -1.68,
+      "price": 26.5,
+      "chg_1d": 0.76,
       "net_1d_yi": -0.02,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 26.75,
-      "volume": 306611
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 26.3,
+      "volume": 178042
     },
     "2609": {
       "name": "陽明",
@@ -3716,7 +3716,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 55.2,
       "volume": 10078
     },
@@ -3730,7 +3730,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.65,
       "volume": 71472
     },
@@ -3744,7 +3744,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.55,
       "volume": 449
     },
@@ -3758,7 +3758,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 51.1,
       "volume": 195
     },
@@ -3772,7 +3772,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.45,
       "volume": 59
     },
@@ -3786,7 +3786,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 98.7,
       "volume": 9054
     },
@@ -3800,7 +3800,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27,
       "volume": 369
     },
@@ -3814,7 +3814,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 42.7,
       "volume": 88400
     },
@@ -3828,7 +3828,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.35,
       "volume": 671
     },
@@ -3842,7 +3842,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50.2,
       "volume": 7248
     },
@@ -3856,7 +3856,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 69.2,
       "volume": 284
     },
@@ -3870,7 +3870,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 89.4,
       "volume": 1544
     },
@@ -3884,7 +3884,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 138.5,
       "volume": 29
     },
@@ -3898,7 +3898,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.85,
       "volume": 306
     },
@@ -3912,7 +3912,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.3,
       "volume": 45
     },
@@ -3926,7 +3926,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 66.6,
       "volume": 23
     },
@@ -3940,7 +3940,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 152.5,
       "volume": 439
     },
@@ -3954,23 +3954,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17.5,
       "volume": 4735
     },
     "2722": {
       "name": "夏都",
-      "price": 17.9,
-      "chg_1d": -2.98,
+      "price": 17.95,
+      "chg_1d": 0.28,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 18.45,
-      "volume": 48116
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 17.9,
+      "volume": 31010
     },
     "2723": {
       "name": "美食-KY",
@@ -3982,7 +3982,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 62.5,
       "volume": 155
     },
@@ -3996,7 +3996,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 222.5,
       "volume": 193
     },
@@ -4010,7 +4010,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25,
       "volume": 15658
     },
@@ -4032,7 +4032,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.3,
       "volume": 10298
     },
@@ -4054,7 +4054,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40.55,
       "volume": 14058
     },
@@ -4068,7 +4068,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 118.5,
       "volume": 24731
     },
@@ -4082,7 +4082,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 93.1,
       "volume": 15006
     },
@@ -4096,7 +4096,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.2,
       "volume": 34018
     },
@@ -4110,7 +4110,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.1,
       "volume": 30942
     },
@@ -4124,7 +4124,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.4,
       "volume": 18449
     },
@@ -4138,7 +4138,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 46.75,
       "volume": 18419
     },
@@ -4152,7 +4152,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.85,
       "volume": 109238
     },
@@ -4174,7 +4174,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.8,
       "volume": 4715
     },
@@ -4188,7 +4188,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 36.15,
       "volume": 22336
     },
@@ -4202,7 +4202,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57,
       "volume": 53374
     },
@@ -4216,7 +4216,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 35.7,
       "volume": 19123
     },
@@ -4230,23 +4230,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 203.5,
       "volume": 1254
     },
     "2929": {
       "name": "淘帝-KY",
-      "price": 5.51,
-      "chg_1d": -0.72,
+      "price": 5.57,
+      "chg_1d": 1.09,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 5.55,
-      "volume": 72147
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 5.51,
+      "volume": 87134
     },
     "3006": {
       "name": "晶豪科",
@@ -4258,7 +4258,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 183.5,
       "volume": 10370
     },
@@ -4272,7 +4272,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3895,
       "volume": 1030
     },
@@ -4294,7 +4294,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 117.5,
       "volume": 378
     },
@@ -4308,7 +4308,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.1,
       "volume": 232
     },
@@ -4322,7 +4322,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 79,
       "volume": 3102
     },
@@ -4336,7 +4336,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 2285,
       "volume": 2955
     },
@@ -4350,7 +4350,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.7,
       "volume": 35
     },
@@ -4364,7 +4364,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 296.5,
       "volume": 1327
     },
@@ -4378,7 +4378,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 45.95,
       "volume": 101
     },
@@ -4392,7 +4392,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 353,
       "volume": 9551
     },
@@ -4406,7 +4406,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.1,
       "volume": 144
     },
@@ -4420,7 +4420,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 199.5,
       "volume": 669
     },
@@ -4434,7 +4434,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 429.5,
       "volume": 1622
     },
@@ -4448,7 +4448,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 170.5,
       "volume": 3947
     },
@@ -4462,7 +4462,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 164,
       "volume": 5310
     },
@@ -4476,7 +4476,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 604,
       "volume": 27406
     },
@@ -4490,7 +4490,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 114.5,
       "volume": 2424
     },
@@ -4504,7 +4504,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15,
       "volume": 46
     },
@@ -4518,7 +4518,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 482,
       "volume": 3977
     },
@@ -4532,7 +4532,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 128,
       "volume": 9344
     },
@@ -4546,7 +4546,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.55,
       "volume": 896
     },
@@ -4568,7 +4568,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 34.5,
       "volume": 1140
     },
@@ -4614,7 +4614,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1525,
       "volume": 3831
     },
@@ -4626,9 +4626,9 @@
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "13:30:23",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.2,
       "volume": 0
     },
@@ -4642,7 +4642,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 98,
       "volume": 322
     },
@@ -4664,7 +4664,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32,
       "volume": 713
     },
@@ -4678,7 +4678,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 509,
       "volume": 35318
     },
@@ -4692,7 +4692,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.2,
       "volume": 16
     },
@@ -4706,7 +4706,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 207,
       "volume": 26
     },
@@ -4720,7 +4720,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1320,
       "volume": 354
     },
@@ -4734,7 +4734,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 72.7,
       "volume": 147
     },
@@ -4756,23 +4756,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 53.5,
       "volume": 5698
     },
     "3150": {
       "name": "鈺寶-創",
-      "price": 10.65,
-      "chg_1d": -7.39,
+      "price": 10.2,
+      "chg_1d": -4.23,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 11.5,
-      "volume": 48001
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 10.65,
+      "volume": 31656
     },
     "3162": {
       "name": "精確",
@@ -4784,7 +4784,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 55.4,
       "volume": 1250
     },
@@ -4798,7 +4798,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 558,
       "volume": 5660
     },
@@ -4812,7 +4812,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 427.5,
       "volume": 21072
     },
@@ -4826,7 +4826,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.7,
       "volume": 56004
     },
@@ -4840,7 +4840,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 167,
       "volume": 1514
     },
@@ -4862,7 +4862,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 35.95,
       "volume": 1656
     },
@@ -4876,7 +4876,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 182,
       "volume": 705
     },
@@ -4890,7 +4890,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 149,
       "volume": 24037
     },
@@ -4904,7 +4904,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 118.5,
       "volume": 1977
     },
@@ -4918,7 +4918,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 33.2,
       "volume": 184
     },
@@ -4932,7 +4932,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 6.41,
       "volume": 58
     },
@@ -4946,7 +4946,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 256.5,
       "volume": 5312
     },
@@ -4960,7 +4960,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 149,
       "volume": 11164
     },
@@ -4974,7 +4974,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 111,
       "volume": 1021
     },
@@ -4988,7 +4988,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 11.45,
       "volume": 56
     },
@@ -5002,7 +5002,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 99.9,
       "volume": 576
     },
@@ -5016,7 +5016,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.2,
       "volume": 207
     },
@@ -5030,7 +5030,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.95,
       "volume": 214
     },
@@ -5044,7 +5044,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 48,
       "volume": 101
     },
@@ -5066,7 +5066,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.65,
       "volume": 247
     },
@@ -5080,7 +5080,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 6.72,
       "volume": 160
     },
@@ -5094,7 +5094,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 816,
       "volume": 4422
     },
@@ -5108,7 +5108,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 37.5,
       "volume": 218
     },
@@ -5122,7 +5122,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.9,
       "volume": 90
     },
@@ -5144,7 +5144,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 11.25,
       "volume": 108
     },
@@ -5158,7 +5158,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 292.5,
       "volume": 13046
     },
@@ -5172,7 +5172,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.45,
       "volume": 1276
     },
@@ -5194,7 +5194,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.05,
       "volume": 81
     },
@@ -5208,7 +5208,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 627,
       "volume": 3459
     },
@@ -5222,7 +5222,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 230.5,
       "volume": 468
     },
@@ -5236,7 +5236,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 5915,
       "volume": 3038
     },
@@ -5250,7 +5250,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 55.1,
       "volume": 80
     },
@@ -5264,7 +5264,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 18.55,
       "volume": 28
     },
@@ -5278,7 +5278,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 262,
       "volume": 2862
     },
@@ -5292,7 +5292,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 131.5,
       "volume": 622
     },
@@ -5306,7 +5306,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.35,
       "volume": 10031
     },
@@ -5320,7 +5320,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 47.25,
       "volume": 96930
     },
@@ -5342,7 +5342,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.95,
       "volume": 81424
     },
@@ -5356,7 +5356,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 38.25,
       "volume": 59
     },
@@ -5370,7 +5370,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1410,
       "volume": 2097
     },
@@ -5384,7 +5384,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 41.65,
       "volume": 269
     },
@@ -5414,7 +5414,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 201.5,
       "volume": 161
     },
@@ -5428,7 +5428,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.8,
       "volume": 177
     },
@@ -5442,7 +5442,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3095,
       "volume": 1154
     },
@@ -5456,7 +5456,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 171,
       "volume": 3111
     },
@@ -5470,7 +5470,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1410,
       "volume": 748
     },
@@ -5484,7 +5484,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 47.75,
       "volume": 715
     },
@@ -5498,7 +5498,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.25,
       "volume": 182
     },
@@ -5520,7 +5520,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 494.5,
       "volume": 526
     },
@@ -5534,7 +5534,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.65,
       "volume": 4569
     },
@@ -5548,7 +5548,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 379,
       "volume": 640
     },
@@ -5562,23 +5562,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 158.5,
       "volume": 236
     },
     "3593": {
       "name": "力銘",
-      "price": 5.59,
-      "chg_1d": 1.64,
+      "price": 5.99,
+      "chg_1d": 7.16,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 5.5,
-      "volume": 20548
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 5.59,
+      "volume": 10358
     },
     "3594": {
       "name": "磐儀",
@@ -5590,7 +5590,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 41.9,
       "volume": 3118
     },
@@ -5604,7 +5604,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 141,
       "volume": 779
     },
@@ -5626,7 +5626,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 178,
       "volume": 12420
     },
@@ -5640,7 +5640,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 24.6,
       "volume": 338
     },
@@ -5654,7 +5654,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.5,
       "volume": 60
     },
@@ -5676,7 +5676,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 58.8,
       "volume": 18579
     },
@@ -5690,7 +5690,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.15,
       "volume": 282
     },
@@ -5704,7 +5704,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 36.3,
       "volume": 71
     },
@@ -5718,7 +5718,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.9,
       "volume": 8
     },
@@ -5732,7 +5732,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.95,
       "volume": 2034
     },
@@ -5746,7 +5746,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 4720,
       "volume": 2179
     },
@@ -5760,7 +5760,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3765,
       "volume": 3678
     },
@@ -5774,7 +5774,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 49.5,
       "volume": 2366
     },
@@ -5788,7 +5788,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 358.5,
       "volume": 1098
     },
@@ -5810,7 +5810,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 41.5,
       "volume": 15
     },
@@ -5824,7 +5824,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 112.5,
       "volume": 1899
     },
@@ -5838,7 +5838,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 447.5,
       "volume": 866
     },
@@ -5860,7 +5860,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 79.8,
       "volume": 8770
     },
@@ -5874,7 +5874,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57,
       "volume": 73
     },
@@ -5888,7 +5888,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.5,
       "volume": 4409
     },
@@ -5902,7 +5902,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 43.9,
       "volume": 1489
     },
@@ -5916,7 +5916,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 85.2,
       "volume": 140
     },
@@ -5930,7 +5930,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 48.05,
       "volume": 271
     },
@@ -5944,7 +5944,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 490,
       "volume": 16859
     },
@@ -5958,7 +5958,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.6,
       "volume": 193
     },
@@ -5972,7 +5972,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 155.5,
       "volume": 38322
     },
@@ -5986,7 +5986,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 34.2,
       "volume": 5442
     },
@@ -6000,7 +6000,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.65,
       "volume": 998
     },
@@ -6014,7 +6014,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.3,
       "volume": 19
     },
@@ -6028,7 +6028,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 56.5,
       "volume": 467
     },
@@ -6050,23 +6050,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 75.3,
       "volume": 18
     },
     "4581": {
       "name": "光隆精密-KY",
-      "price": 43.55,
-      "chg_1d": -0.57,
+      "price": 43.7,
+      "chg_1d": 0.34,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 43.8,
-      "volume": 18041
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 43.55,
+      "volume": 6064
     },
     "4587": {
       "name": "寶元數控",
@@ -6078,23 +6078,23 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:04",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.45,
-      "volume": 22595
+      "volume": 21594
     },
     "4588": {
       "name": "玖鼎電力",
-      "price": 46.6,
-      "chg_1d": -2.51,
+      "price": 47.2,
+      "chg_1d": 1.29,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 47.8,
-      "volume": 23413
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 46.6,
+      "volume": 46507
     },
     "4721": {
       "name": "美琪瑪",
@@ -6106,7 +6106,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 54.5,
       "volume": 165
     },
@@ -6120,7 +6120,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 95.4,
       "volume": 620
     },
@@ -6134,7 +6134,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 583,
       "volume": 472
     },
@@ -6148,7 +6148,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.8,
       "volume": 7512
     },
@@ -6162,7 +6162,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.75,
       "volume": 3111
     },
@@ -6176,9 +6176,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:41:20",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 77.4,
-      "volume": 248909
+      "volume": 248908
     },
     "4927": {
       "name": "泰鼎-KY",
@@ -6190,7 +6190,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 37.65,
       "volume": 8313
     },
@@ -6204,7 +6204,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 136,
       "volume": 1265
     },
@@ -6218,7 +6218,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 80.1,
       "volume": 4904
     },
@@ -6232,7 +6232,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.65,
       "volume": 20
     },
@@ -6246,7 +6246,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 5.55,
       "volume": 12
     },
@@ -6260,7 +6260,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.6,
       "volume": 221
     },
@@ -6274,7 +6274,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 74.2,
       "volume": 58
     },
@@ -6288,7 +6288,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 112.5,
       "volume": 442
     },
@@ -6302,7 +6302,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 310,
       "volume": 29127
     },
@@ -6316,7 +6316,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.8,
       "volume": 3000
     },
@@ -6330,7 +6330,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 178,
       "volume": 577
     },
@@ -6344,7 +6344,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 351,
       "volume": 241
     },
@@ -6358,7 +6358,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 204.5,
       "volume": 1445
     },
@@ -6372,7 +6372,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 67.5,
       "volume": 267
     },
@@ -6386,7 +6386,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 279.5,
       "volume": 858
     },
@@ -6400,7 +6400,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 93.7,
       "volume": 351
     },
@@ -6414,7 +6414,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 120,
       "volume": 2863
     },
@@ -6428,7 +6428,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 297,
       "volume": 10767
     },
@@ -6442,7 +6442,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:10:08",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.2,
       "volume": 15534
     },
@@ -6456,7 +6456,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 76.8,
       "volume": 27
     },
@@ -6470,7 +6470,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 37.8,
       "volume": 31065
     },
@@ -6484,7 +6484,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.3,
       "volume": 32
     },
@@ -6498,7 +6498,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 24.6,
       "volume": 90
     },
@@ -6512,7 +6512,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.6,
       "volume": 3200
     },
@@ -6526,7 +6526,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.35,
       "volume": 3001
     },
@@ -6540,7 +6540,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27,
       "volume": 49
     },
@@ -6554,7 +6554,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.5,
       "volume": 7263
     },
@@ -6568,7 +6568,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 46.5,
       "volume": 276657
     },
@@ -6582,7 +6582,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17.6,
       "volume": 25
     },
@@ -6596,7 +6596,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 69.6,
       "volume": 147
     },
@@ -6610,7 +6610,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.45,
       "volume": 402
     },
@@ -6624,7 +6624,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32,
       "volume": 155
     },
@@ -6638,7 +6638,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.95,
       "volume": 1928
     },
@@ -6652,7 +6652,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 207,
       "volume": 207
     },
@@ -6666,7 +6666,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 107.5,
       "volume": 43
     },
@@ -6680,7 +6680,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:15:35",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14,
       "volume": 11000
     },
@@ -6694,7 +6694,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 70.3,
       "volume": 1205
     },
@@ -6708,7 +6708,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 26.8,
       "volume": 89
     },
@@ -6722,7 +6722,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.4,
       "volume": 38
     },
@@ -6736,7 +6736,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:15:08",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.6,
       "volume": 28500
     },
@@ -6750,7 +6750,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 18,
       "volume": 64
     },
@@ -6764,7 +6764,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:34:48",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 38.45,
       "volume": 1001
     },
@@ -6786,9 +6786,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:58:34",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.9,
-      "volume": 49817
+      "volume": 41551
     },
     "5267": {
       "name": "龍翩",
@@ -6800,7 +6800,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "11:53:40",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 29.25,
       "volume": 2009
     },
@@ -6814,7 +6814,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1025,
       "volume": 357
     },
@@ -6828,7 +6828,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.45,
       "volume": 20
     },
@@ -6842,7 +6842,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10725,
       "volume": 276
     },
@@ -6864,7 +6864,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.4,
       "volume": 79
     },
@@ -6894,7 +6894,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 51.2,
       "volume": 59
     },
@@ -6908,7 +6908,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 61,
       "volume": 341
     },
@@ -6922,7 +6922,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 119,
       "volume": 106
     },
@@ -6936,7 +6936,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 728,
       "volume": 902
     },
@@ -6950,7 +6950,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.15,
       "volume": 315
     },
@@ -6964,9 +6964,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:48",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 43.9,
-      "volume": 429384
+      "volume": 418626
     },
     "5299": {
       "name": "杰力",
@@ -6978,7 +6978,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 68.5,
       "volume": 183
     },
@@ -6992,7 +6992,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 7.06,
       "volume": 207
     },
@@ -7006,7 +7006,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 81.9,
       "volume": 36
     },
@@ -7020,7 +7020,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 44.95,
       "volume": 1901
     },
@@ -7034,7 +7034,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 45.8,
       "volume": 1096
     },
@@ -7048,7 +7048,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32,
       "volume": 812
     },
@@ -7070,7 +7070,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 113.5,
       "volume": 10399
     },
@@ -7092,7 +7092,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 84.5,
       "volume": 6001
     },
@@ -7122,7 +7122,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 69.2,
       "volume": 3810
     },
@@ -7136,7 +7136,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.6,
       "volume": 1022
     },
@@ -7150,7 +7150,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 62.1,
       "volume": 1692
     },
@@ -7164,7 +7164,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 127,
       "volume": 69
     },
@@ -7178,7 +7178,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 394.5,
       "volume": 643
     },
@@ -7192,7 +7192,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 111,
       "volume": 1667
     },
@@ -7206,7 +7206,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 71,
       "volume": 361
     },
@@ -7220,7 +7220,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.4,
       "volume": 2498
     },
@@ -7234,7 +7234,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 70.2,
       "volume": 1739
     },
@@ -7248,7 +7248,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 36.9,
       "volume": 181
     },
@@ -7262,7 +7262,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 95.4,
       "volume": 55538
     },
@@ -7276,23 +7276,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 137,
       "volume": 2534
     },
     "5484": {
       "name": "慧友",
-      "price": 23.7,
-      "chg_1d": -6.32,
+      "price": 23.5,
+      "chg_1d": -0.84,
       "net_1d_yi": -0.01,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 25.3,
-      "volume": 117681
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 23.7,
+      "volume": 85647
     },
     "5487": {
       "name": "通泰",
@@ -7304,7 +7304,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.8,
       "volume": 54
     },
@@ -7318,7 +7318,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.47,
       "volume": 68
     },
@@ -7332,7 +7332,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40,
       "volume": 20001
     },
@@ -7346,7 +7346,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 76.2,
       "volume": 60
     },
@@ -7360,7 +7360,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 687,
       "volume": 1421
     },
@@ -7374,7 +7374,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32.15,
       "volume": 5444
     },
@@ -7388,7 +7388,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.15,
       "volume": 48
     },
@@ -7402,7 +7402,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 47.6,
       "volume": 238
     },
@@ -7416,7 +7416,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.8,
       "volume": 929
     },
@@ -7430,7 +7430,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 76.6,
       "volume": 42
     },
@@ -7444,7 +7444,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 51,
       "volume": 4938
     },
@@ -7458,7 +7458,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.45,
       "volume": 13813
     },
@@ -7472,7 +7472,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 188.5,
       "volume": 7639
     },
@@ -7486,7 +7486,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 67.5,
       "volume": 4694
     },
@@ -7500,7 +7500,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 29,
       "volume": 1000
     },
@@ -7514,7 +7514,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 60.9,
       "volume": 325
     },
@@ -7528,7 +7528,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30,
       "volume": 160
     },
@@ -7542,7 +7542,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 44.35,
       "volume": 4838
     },
@@ -7556,7 +7556,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.45,
       "volume": 19
     },
@@ -7570,7 +7570,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40.7,
       "volume": 43
     },
@@ -7584,7 +7584,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 11.2,
       "volume": 10360
     },
@@ -7598,7 +7598,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 56.8,
       "volume": 138
     },
@@ -7612,7 +7612,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.2,
       "volume": 1708
     },
@@ -7626,7 +7626,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 276,
       "volume": 639
     },
@@ -7640,7 +7640,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 38.8,
       "volume": 20284
     },
@@ -7654,7 +7654,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.8,
       "volume": 41
     },
@@ -7668,7 +7668,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 34.3,
       "volume": 247
     },
@@ -7682,7 +7682,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.6,
       "volume": 113
     },
@@ -7696,7 +7696,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.3,
       "volume": 55
     },
@@ -7718,7 +7718,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17,
       "volume": 346
     },
@@ -7732,7 +7732,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.85,
       "volume": 396
     },
@@ -7746,7 +7746,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.85,
       "volume": 117
     },
@@ -7760,7 +7760,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 181,
       "volume": 218
     },
@@ -7774,7 +7774,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 535,
       "volume": 1169
     },
@@ -7788,7 +7788,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 38.35,
       "volume": 17848
     },
@@ -7800,9 +7800,9 @@
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "13:30:05",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 33.69,
       "volume": 0
     },
@@ -7824,7 +7824,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 202,
       "volume": 239
     },
@@ -7838,7 +7838,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 127,
       "volume": 21447
     },
@@ -7852,7 +7852,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.8,
       "volume": 41016
     },
@@ -7866,7 +7866,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.7,
       "volume": 4178
     },
@@ -7880,7 +7880,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.75,
       "volume": 2100
     },
@@ -7894,7 +7894,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.3,
       "volume": 14673
     },
@@ -7908,7 +7908,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39,
       "volume": 386
     },
@@ -7922,7 +7922,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.5,
       "volume": 509
     },
@@ -7936,7 +7936,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.7,
       "volume": 14
     },
@@ -7950,7 +7950,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50.6,
       "volume": 1656
     },
@@ -7964,7 +7964,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 37.2,
       "volume": 9806
     },
@@ -7978,7 +7978,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 34.15,
       "volume": 285
     },
@@ -7992,7 +7992,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 144,
       "volume": 3810
     },
@@ -8006,7 +8006,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32.1,
       "volume": 316
     },
@@ -8020,7 +8020,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 43.2,
       "volume": 265
     },
@@ -8034,7 +8034,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 73.6,
       "volume": 1304
     },
@@ -8048,7 +8048,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40.7,
       "volume": 1193
     },
@@ -8062,7 +8062,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 59.1,
       "volume": 11728
     },
@@ -8076,7 +8076,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 99.7,
       "volume": 2398
     },
@@ -8090,7 +8090,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 37.3,
       "volume": 60
     },
@@ -8104,7 +8104,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10.7,
       "volume": 15839
     },
@@ -8118,7 +8118,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 38.85,
       "volume": 251
     },
@@ -8132,7 +8132,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 60.2,
       "volume": 7809
     },
@@ -8146,7 +8146,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 72.1,
       "volume": 1621
     },
@@ -8160,7 +8160,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 94.5,
       "volume": 46
     },
@@ -8174,7 +8174,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 29.85,
       "volume": 51
     },
@@ -8188,7 +8188,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 313,
       "volume": 486
     },
@@ -8202,7 +8202,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 195.5,
       "volume": 769
     },
@@ -8216,7 +8216,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 46.2,
       "volume": 23
     },
@@ -8230,7 +8230,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40.75,
       "volume": 398
     },
@@ -8244,7 +8244,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 65.9,
       "volume": 319
     },
@@ -8258,7 +8258,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 49.15,
       "volume": 498
     },
@@ -8272,7 +8272,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 71.4,
       "volume": 1279
     },
@@ -8286,7 +8286,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 47.45,
       "volume": 3385
     },
@@ -8298,11 +8298,11 @@
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "13:23:01",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.1,
-      "volume": 17100
+      "volume": 0
     },
     "6213": {
       "name": "聯茂",
@@ -8314,7 +8314,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 463,
       "volume": 5956
     },
@@ -8328,7 +8328,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 176,
       "volume": 1171
     },
@@ -8342,7 +8342,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 68.7,
       "volume": 415
     },
@@ -8356,7 +8356,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 88.8,
       "volume": 2070
     },
@@ -8370,7 +8370,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3980,
       "volume": 1082
     },
@@ -8384,7 +8384,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 48.85,
       "volume": 186
     },
@@ -8398,7 +8398,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 99.7,
       "volume": 83
     },
@@ -8412,23 +8412,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.35,
       "volume": 12
     },
     "6230": {
       "name": "尼得科超眾",
       "price": 77.1,
-      "chg_1d": -5.51,
+      "chg_1d": 0,
       "net_1d_yi": -0.01,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 81.6,
-      "volume": 27410
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 77.1,
+      "volume": 5344
     },
     "6231": {
       "name": "系微",
@@ -8440,7 +8440,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 167.5,
       "volume": 662680
     },
@@ -8454,7 +8454,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.3,
       "volume": 292
     },
@@ -8466,9 +8466,9 @@
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "11:00:18",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.15,
       "volume": 0
     },
@@ -8482,7 +8482,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.4,
       "volume": 107
     },
@@ -8496,7 +8496,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 189.5,
       "volume": 4558
     },
@@ -8510,7 +8510,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 26.2,
       "volume": 82
     },
@@ -8524,7 +8524,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.5,
       "volume": 1090
     },
@@ -8554,7 +8554,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 137,
       "volume": 4808
     },
@@ -8568,7 +8568,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 18.55,
       "volume": 98
     },
@@ -8582,7 +8582,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 56.4,
       "volume": 188
     },
@@ -8596,7 +8596,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.9,
       "volume": 59
     },
@@ -8610,7 +8610,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 53.3,
       "volume": 3982
     },
@@ -8624,7 +8624,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 198.5,
       "volume": 3383
     },
@@ -8638,7 +8638,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.7,
       "volume": 204
     },
@@ -8652,7 +8652,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 597,
       "volume": 13717
     },
@@ -8666,7 +8666,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 16.95,
       "volume": 20219
     },
@@ -8680,7 +8680,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 67.9,
       "volume": 165
     },
@@ -8694,7 +8694,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 168.5,
       "volume": 5351
     },
@@ -8708,7 +8708,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 94.3,
       "volume": 237
     },
@@ -8730,7 +8730,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.1,
       "volume": 98
     },
@@ -8744,7 +8744,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 55.2,
       "volume": 202
     },
@@ -8758,7 +8758,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 198,
       "volume": 19816
     },
@@ -8796,7 +8796,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 161,
       "volume": 1815
     },
@@ -8810,7 +8810,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 213,
       "volume": 219
     },
@@ -8824,7 +8824,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 45.95,
       "volume": 71
     },
@@ -8854,7 +8854,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:34:35",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.05,
       "volume": 168240
     },
@@ -8868,7 +8868,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 709,
       "volume": 219
     },
@@ -8882,7 +8882,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 54.7,
       "volume": 112
     },
@@ -8896,7 +8896,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50.1,
       "volume": 576
     },
@@ -8910,7 +8910,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 297,
       "volume": 589
     },
@@ -8924,7 +8924,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 87.3,
       "volume": 45
     },
@@ -8938,7 +8938,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 36.8,
       "volume": 1334
     },
@@ -8952,7 +8952,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 97.2,
       "volume": 157
     },
@@ -8974,7 +8974,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 244,
       "volume": 1598
     },
@@ -8988,7 +8988,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.95,
       "volume": 98
     },
@@ -9002,7 +9002,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.35,
       "volume": 127
     },
@@ -9016,9 +9016,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:58",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.6,
-      "volume": 287025
+      "volume": 287022
     },
     "6435": {
       "name": "大中",
@@ -9030,7 +9030,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 161,
       "volume": 174
     },
@@ -9044,7 +9044,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.75,
       "volume": 7287
     },
@@ -9058,7 +9058,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 204.5,
       "volume": 1858
     },
@@ -9072,7 +9072,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 66.7,
       "volume": 638
     },
@@ -9086,7 +9086,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 43,
       "volume": 18
     },
@@ -9100,9 +9100,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:55:12",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 6.67,
-      "volume": 26019
+      "volume": 26016
     },
     "6477": {
       "name": "安集",
@@ -9114,7 +9114,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.45,
       "volume": 253
     },
@@ -9128,7 +9128,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50,
       "volume": 103
     },
@@ -9142,7 +9142,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 505,
       "volume": 6178
     },
@@ -9164,7 +9164,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 40.3,
       "volume": 124
     },
@@ -9178,7 +9178,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 77.5,
       "volume": 27990
     },
@@ -9192,7 +9192,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 2130,
       "volume": 570
     },
@@ -9206,7 +9206,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17.9,
       "volume": 3423
     },
@@ -9228,7 +9228,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 3175,
       "volume": 380
     },
@@ -9242,7 +9242,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 46.5,
       "volume": 100
     },
@@ -9256,7 +9256,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 58.7,
       "volume": 238
     },
@@ -9270,7 +9270,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 75.1,
       "volume": 232
     },
@@ -9284,7 +9284,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 206.5,
       "volume": 1893
     },
@@ -9298,7 +9298,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:04:37",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 29.65,
       "volume": 26
     },
@@ -9312,7 +9312,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 204.5,
       "volume": 3394
     },
@@ -9326,7 +9326,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.9,
       "volume": 2469
     },
@@ -9340,7 +9340,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:28:15",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.15,
       "volume": 6007
     },
@@ -9354,7 +9354,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 64.5,
       "volume": 8
     },
@@ -9368,7 +9368,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 15.9,
       "volume": 60
     },
@@ -9382,9 +9382,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.35,
-      "volume": 26376
+      "volume": 26175
     },
     "6560": {
       "name": "欣普羅",
@@ -9396,7 +9396,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 28.2,
       "volume": 10552
     },
@@ -9410,7 +9410,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:03:13",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 12.55,
       "volume": 26221
     },
@@ -9424,9 +9424,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:58",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 26.65,
-      "volume": 708909
+      "volume": 621074
     },
     "6568": {
       "name": "宏觀",
@@ -9438,7 +9438,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 89.2,
       "volume": 69
     },
@@ -9452,7 +9452,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.94,
       "volume": 47
     },
@@ -9466,7 +9466,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 140,
       "volume": 202
     },
@@ -9480,7 +9480,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 108.5,
       "volume": 78
     },
@@ -9494,7 +9494,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 262,
       "volume": 199
     },
@@ -9508,7 +9508,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 71.8,
       "volume": 691
     },
@@ -9522,7 +9522,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 169.5,
       "volume": 1321
     },
@@ -9536,7 +9536,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17.6,
       "volume": 254
     },
@@ -9550,23 +9550,23 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.3,
       "volume": 19010
     },
     "6606": {
       "name": "建德工業",
-      "price": 21.7,
-      "chg_1d": -3.77,
+      "price": 21.8,
+      "chg_1d": 0.46,
       "net_1d_yi": -0.01,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 22.55,
-      "volume": 130013
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 21.7,
+      "volume": 28000
     },
     "6609": {
       "name": "瀧澤科",
@@ -9578,7 +9578,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 41.2,
       "volume": 1121
     },
@@ -9592,7 +9592,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32.9,
       "volume": 51
     },
@@ -9606,23 +9606,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 633,
       "volume": 149
     },
     "6641": {
       "name": "基士德-KY",
-      "price": 15.2,
-      "chg_1d": -7.6,
+      "price": 15.45,
+      "chg_1d": 1.64,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 16.45,
-      "volume": 31010
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 15.2,
+      "volume": 1060
     },
     "6643": {
       "name": "M31",
@@ -9634,7 +9634,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 293.5,
       "volume": 418
     },
@@ -9648,7 +9648,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1400,
       "volume": 1898
     },
@@ -9662,7 +9662,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.1,
       "volume": 2
     },
@@ -9676,9 +9676,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:56",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.15,
-      "volume": 112246
+      "volume": 111245
     },
     "6689": {
       "name": "伊雲谷",
@@ -9690,7 +9690,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 56.8,
       "volume": 840
     },
@@ -9704,7 +9704,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 298,
       "volume": 905
     },
@@ -9718,7 +9718,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.3,
       "volume": 5339
     },
@@ -9732,7 +9732,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 27.35,
       "volume": 62
     },
@@ -9746,9 +9746,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:23",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 84.9,
-      "volume": 6212
+      "volume": 4211
     },
     "6727": {
       "name": "亞泰金屬",
@@ -9760,7 +9760,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 268.5,
       "volume": 686
     },
@@ -9774,7 +9774,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.35,
       "volume": 232
     },
@@ -9788,7 +9788,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 108,
       "volume": 748
     },
@@ -9802,7 +9802,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 30.7,
       "volume": 64
     },
@@ -9816,7 +9816,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 47.25,
       "volume": 42707
     },
@@ -9830,7 +9830,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:32:20",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.5,
       "volume": 70873
     },
@@ -9844,9 +9844,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:58:29",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.15,
-      "volume": 161817
+      "volume": 158510
     },
     "6788": {
       "name": "華景電",
@@ -9858,7 +9858,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 232,
       "volume": 166
     },
@@ -9872,7 +9872,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 296,
       "volume": 662
     },
@@ -9886,7 +9886,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:33:35",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 4.42,
       "volume": 40007
     },
@@ -9900,7 +9900,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 245.5,
       "volume": 83366
     },
@@ -9922,7 +9922,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 243.5,
       "volume": 1687
     },
@@ -9936,7 +9936,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:01:37",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.8,
       "volume": 55832
     },
@@ -9950,7 +9950,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "12:54:59",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 11.75,
       "volume": 25000
     },
@@ -9964,7 +9964,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50.3,
       "volume": 176
     },
@@ -9978,7 +9978,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 97.5,
       "volume": 68
     },
@@ -9992,7 +9992,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 46.5,
       "volume": 724
     },
@@ -10006,7 +10006,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:22:08",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 24.5,
       "volume": 14500
     },
@@ -10028,7 +10028,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25,
       "volume": 19
     },
@@ -10042,7 +10042,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 120,
       "volume": 424
     },
@@ -10056,7 +10056,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 211,
       "volume": 128
     },
@@ -10070,7 +10070,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21.8,
       "volume": 24
     },
@@ -10084,7 +10084,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 119.5,
       "volume": 84
     },
@@ -10098,9 +10098,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:54:34",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.5,
-      "volume": 281817
+      "volume": 277767
     },
     "6925": {
       "name": "意藍",
@@ -10112,7 +10112,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 104,
       "volume": 3686
     },
@@ -10126,7 +10126,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:25:22",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 49.5,
       "volume": 14915
     },
@@ -10140,9 +10140,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:59",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 10.5,
-      "volume": 1782737
+      "volume": 1637029
     },
     "6944": {
       "name": "兆聯實業",
@@ -10154,7 +10154,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 536,
       "volume": 249
     },
@@ -10168,7 +10168,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:22:10",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 7.02,
       "volume": 2246
     },
@@ -10182,7 +10182,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 50.9,
       "volume": 125
     },
@@ -10196,7 +10196,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 25.9,
       "volume": 540
     },
@@ -10210,7 +10210,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 60.6,
       "volume": 37
     },
@@ -10224,7 +10224,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.2,
       "volume": 47
     },
@@ -10238,9 +10238,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:52:51",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 165,
-      "volume": 72586
+      "volume": 71586
     },
     "6983": {
       "name": "華洋精機",
@@ -10252,7 +10252,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 218,
       "volume": 11334
     },
@@ -10266,9 +10266,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:58:17",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.3,
-      "volume": 38250
+      "volume": 27250
     },
     "6990": {
       "name": "華鉬",
@@ -10280,9 +10280,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:42",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 72.9,
-      "volume": 184500
+      "volume": 184079
     },
     "6994": {
       "name": "富威電力",
@@ -10294,7 +10294,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.75,
       "volume": 461
     },
@@ -10306,11 +10306,11 @@
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "12:42:25",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 66,
-      "volume": 3000
+      "volume": 0
     },
     "7455": {
       "name": "樺緯物聯",
@@ -10322,7 +10322,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "12:07:43",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 46.5,
       "volume": 1006
     },
@@ -10334,11 +10334,11 @@
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "11:07:50",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 26.3,
-      "volume": 1000
+      "volume": 0
     },
     "7610": {
       "name": "聯友金屬-創",
@@ -10350,7 +10350,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 705,
       "volume": 789
     },
@@ -10362,9 +10362,9 @@
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "13:21:08",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.75,
       "volume": 0
     },
@@ -10378,7 +10378,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 55.2,
       "volume": 73
     },
@@ -10392,7 +10392,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 348.5,
       "volume": 865
     },
@@ -10406,7 +10406,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 192,
       "volume": 2185036
     },
@@ -10420,7 +10420,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 23.05,
       "volume": 10011
     },
@@ -10434,23 +10434,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 682,
       "volume": 4069
     },
     "7732": {
       "name": "金興精密",
       "price": 30.2,
-      "chg_1d": -0.17,
+      "chg_1d": 0,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 30.25,
-      "volume": 5038
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 30.2,
+      "volume": 1000
     },
     "7738": {
       "name": "東聯互動",
@@ -10462,7 +10462,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 149,
       "volume": 1398
     },
@@ -10476,9 +10476,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:23",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 34.3,
-      "volume": 2104
+      "volume": 2100
     },
     "7765": {
       "name": "中華資安",
@@ -10490,7 +10490,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 416,
       "volume": 12454
     },
@@ -10504,7 +10504,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 39.95,
       "volume": 4006
     },
@@ -10518,7 +10518,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 86,
       "volume": 229
     },
@@ -10532,7 +10532,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 82.2,
       "volume": 900
     },
@@ -10546,7 +10546,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1205,
       "volume": 161
     },
@@ -10560,7 +10560,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1535,
       "volume": 578
     },
@@ -10574,7 +10574,7 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:39:50",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 61,
       "volume": 4716
     },
@@ -10588,9 +10588,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:59:18",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 82.9,
-      "volume": 210745
+      "volume": 201795
     },
     "7918": {
       "name": "創鉅材料",
@@ -10602,9 +10602,9 @@
       "quoteSource": "yahoo-chart",
       "quoteDate": "2026-12-14",
       "quoteTime": "14:50:41",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 511,
-      "volume": 22963
+      "volume": 22952
     },
     "8011": {
       "name": "台通",
@@ -10616,7 +10616,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.15,
       "volume": 218
     },
@@ -10630,7 +10630,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 240.5,
       "volume": 419
     },
@@ -10644,7 +10644,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 239.5,
       "volume": 3816
     },
@@ -10658,7 +10658,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 109,
       "volume": 968
     },
@@ -10672,7 +10672,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 143.5,
       "volume": 1918
     },
@@ -10686,7 +10686,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 109,
       "volume": 2682
     },
@@ -10700,7 +10700,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 20.25,
       "volume": 45257
     },
@@ -10714,7 +10714,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 135,
       "volume": 6812
     },
@@ -10728,7 +10728,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.5,
       "volume": 107
     },
@@ -10742,7 +10742,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 553,
       "volume": 20224
     },
@@ -10756,7 +10756,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 51.7,
       "volume": 1593
     },
@@ -10770,7 +10770,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.9,
       "volume": 1671
     },
@@ -10784,7 +10784,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 11.9,
       "volume": 6010
     },
@@ -10798,7 +10798,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 13.3,
       "volume": 99
     },
@@ -10812,7 +10812,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 134,
       "volume": 10324
     },
@@ -10826,7 +10826,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 45.45,
       "volume": 3112
     },
@@ -10840,7 +10840,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.65,
       "volume": 600
     },
@@ -10862,7 +10862,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 204,
       "volume": 176
     },
@@ -10876,7 +10876,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 79.9,
       "volume": 1011
     },
@@ -10890,7 +10890,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 21,
       "volume": 88
     },
@@ -10904,7 +10904,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 9.99,
       "volume": 2267
     },
@@ -10918,7 +10918,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 123.5,
       "volume": 67
     },
@@ -10932,7 +10932,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 55.8,
       "volume": 1576
     },
@@ -10946,7 +10946,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 18.85,
       "volume": 175
     },
@@ -10960,7 +10960,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 45.2,
       "volume": 763
     },
@@ -10974,7 +10974,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 63.2,
       "volume": 8687
     },
@@ -10988,7 +10988,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 156.5,
       "volume": 482
     },
@@ -11002,7 +11002,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 37.4,
       "volume": 279
     },
@@ -11024,7 +11024,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 34,
       "volume": 1790
     },
@@ -11038,7 +11038,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 19.95,
       "volume": 249
     },
@@ -11052,7 +11052,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 63.7,
       "volume": 5838
     },
@@ -11066,7 +11066,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 93.7,
       "volume": 717
     },
@@ -11080,7 +11080,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 138,
       "volume": 573
     },
@@ -11094,7 +11094,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 1540,
       "volume": 2722
     },
@@ -11108,23 +11108,23 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 70.8,
       "volume": 117
     },
     "8367": {
       "name": "建新國際",
-      "price": 38.6,
+      "price": 38.5,
       "chg_1d": -0.26,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 38.7,
-      "volume": 33119
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 38.6,
+      "volume": 16405
     },
     "8422": {
       "name": "可寧衛*",
@@ -11136,37 +11136,37 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 22.85,
       "volume": 5465
     },
     "8423": {
       "name": "保綠-KY",
       "price": 17.3,
-      "chg_1d": 0.29,
+      "chg_1d": 0,
       "net_1d_yi": 0,
       "market": "TPEX",
       "quoteStatus": "fallback",
       "quoteSource": "yahoo-chart",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": "13:15:20",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 17.25,
-      "volume": 10000
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 17.3,
+      "volume": 0
     },
     "8443": {
       "name": "阿瘦",
-      "price": 10,
-      "chg_1d": 1.32,
+      "price": 9.8,
+      "chg_1d": -2,
       "net_1d_yi": 0,
       "market": "TWSE",
       "quoteStatus": "fallback",
       "quoteSource": "twse-stock-day-all",
-      "quoteDate": "2026-12-11",
+      "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
-      "previousClose": 9.87,
-      "volume": 10593
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
+      "previousClose": 10,
+      "volume": 15813
     },
     "8454": {
       "name": "富邦媒",
@@ -11178,7 +11178,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 196.5,
       "volume": 478
     },
@@ -11192,7 +11192,7 @@
       "quoteSource": "tpex-daily-close",
       "quoteDate": "2026-12-14",
       "quoteTime": null,
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 61.8,
       "volume": 1000
     },
@@ -11206,7 +11206,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 32.35,
       "volume": 455
     },
@@ -11220,7 +11220,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17.5,
       "volume": 218
     },
@@ -11234,7 +11234,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 14.95,
       "volume": 58
     },
@@ -11264,7 +11264,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 57.6,
       "volume": 98
     },
@@ -11278,7 +11278,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 17.2,
       "volume": 72
     },
@@ -11292,7 +11292,7 @@
       "quoteSource": "twse-mis",
       "quoteDate": "2026-12-14",
       "quoteTime": "13:30:00",
-      "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+      "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
       "previousClose": 58.2,
       "volume": 1952
     }
@@ -11303,7 +11303,7 @@
       "ok": true,
       "rows": 639,
       "requested": 720,
-      "failCount": 203,
+      "failCount": 162,
       "lastOkDate": "2026-12-14",
       "lastError": "9106.TWO HTTP 404"
     },
@@ -11322,7 +11322,7 @@
       "rows": 54,
       "requested": 180,
       "failCount": 0,
-      "lastOkDate": "2026-12-11",
+      "lastOkDate": "2026-12-14",
       "lastError": null
     },
     {
@@ -11330,8 +11330,8 @@
       "ok": true,
       "rows": 45,
       "requested": 126,
-      "failCount": 203,
-      "lastOkDate": "2026-12-11",
+      "failCount": 162,
+      "lastOkDate": "2026-12-14",
       "lastError": "9106.TWO HTTP 404"
     },
     {
@@ -11380,13 +11380,13 @@
       "lastError": null
     }
   ],
-  "quoteUpdatedAt": "2026-12-14T15:01:17.020Z",
+  "quoteUpdatedAt": "2026-12-14T22:14:31.104Z",
   "realtimeStatus": {
     "source": "merged-quotes",
     "ok": true,
     "rows": 639,
     "requested": 720,
-    "failCount": 203,
+    "failCount": 162,
     "lastOkDate": "2026-12-14",
     "lastError": "9106.TWO HTTP 404"
   }
